@@ -1869,4 +1869,9 @@ void ACasaControleur::PasTour()
 	{
 		const FString Nom = FString::Printf(TEXT("%s/%03d_%s.png"), *DossierTour, IndexTour, *Pt.Nom);
 		FScreenshotRequest::RequestScreenshot(Nom, false, false);
-		UE_LOG(LogTemp, Display, TE
+		UE_LOG(LogTemp, Display, TEXT("[tour] %d/%d %s (%.1f s%s) images %.2f ms moy (%.1f i/s), max %.1f ms, %d images"), IndexTour + 1, Tour.Num(), *Pt.Nom, Ecoule, Charge ? TEXT("") : TEXT(", chargement pas fini"),
+			NbDt ? SommeDt / NbDt * 1000.0 : 0.0, SommeDt > 0.0 ? NbDt / SommeDt : 0.0, MaxDt * 1000.0, NbDt);
+		++IndexTour; DebutPoint = -1;
+		if (IndexTour >= Tour.Num()) DebutPoint = Maintenant;
+	}
+}
