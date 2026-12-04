@@ -1,0 +1,3890 @@
+[
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_base.f_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_body.f_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P00/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_003/Face/f_003_nrw_FaceMesh.f_003_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P00/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P00/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P00/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P00/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P00/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P00/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_scoopneck.f_tal_nrw_scoopneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P00/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_slacks_belt.f_tal_nrw_slacks_belt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P00/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P00/MI_Additional_Bottom_1.MI_Additional_Bottom_1",
+     "/Game/Crowd/Cuits/P00/MI_Additional_Bottom_2.MI_Additional_Bottom_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_loafers.f_tal_nrw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P00/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_Updo.Hair_S_Updo",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_003_nrw_FaceMesh_Hair_S_Updo.GB_f_003_nrw_FaceMesh_Hair_S_Updo"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Eyelashes_S_Thin.Eyelashes_S_Thin",
+    "liaison": "/Game/Crowd/Character/Female/f_003/Hair/GroomBinding/Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_base.f_tal_ovw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_body.f_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P01/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_005/Face/f_005_nrw_FaceMesh.f_005_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P01/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P01/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P01/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P01/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P01/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P01/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_buttonOpen.f_tal_ovw_buttonOpen",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P01/MI_Additional_Top_0.MI_Additional_Top_0",
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_skirt.f_tal_ovw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P01/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P01/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_dressFlats.f_tal_ovw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P01/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_LowPonytail.Hair_S_LowPonytail",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_005_nrw_FaceMesh_Hair_S_LowPonytail.GB_f_005_nrw_FaceMesh_Hair_S_LowPonytail"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_004/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Female/f_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Sparse_m_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_base.f_tal_unw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_body.f_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P02/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_001/Face/f_001_nrw_FaceMesh.f_001_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P02/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P02/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P02/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P02/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P02/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P02/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_scoopneck_croppedJacket.f_tal_unw_scoopneck_croppedJacket",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P02/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P02/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_skirt.f_tal_unw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P02/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P02/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_loafers.f_tal_unw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P02/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_001/Hair/Hair/Hair_S_Coil.Hair_S_Coil",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_001_nrw_FaceMesh_Hair_S_Coil.GB_f_001_nrw_FaceMesh_Hair_S_Coil"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_001/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Female/f_001/Hair/GroomBinding/Eyelashes_L_SlightCurl_f_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_L_SlightCurl_f_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_base.f_tal_unw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_body.f_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P03/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_004/Face/f_004_nrw_FaceMesh.f_004_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P03/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P03/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P03/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P03/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P03/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P03/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_buttonDown.f_tal_unw_buttonDown",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P03/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_slacks_belt.f_tal_unw_slacks_belt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P03/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P03/MI_Additional_Bottom_1.MI_Additional_Bottom_1",
+     "/Game/Crowd/Cuits/P03/MI_Additional_Bottom_2.MI_Additional_Bottom_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_dressFlats.f_tal_unw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P03/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_005/Hair/Hair/Hair_M_BobCurly.Hair_M_BobCurly",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_004_nrw_FaceMesh_Hair_M_BobCurly.GB_f_004_nrw_FaceMesh_Hair_M_BobCurly"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_002/Hair/Hair/Eyelashes_L_ThickCurl.Eyelashes_L_ThickCurl",
+    "liaison": "/Game/Crowd/Character/Female/f_002/Hair/GroomBinding/Eyelashes_L_ThickCurl_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding.Eyelashes_L_ThickCurl_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_base.f_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_body.f_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P04/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_006/Face/f_006_nrw_FaceMesh.f_006_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P04/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P04/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P04/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P04/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P04/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P04/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_scoopneck_blazer.f_tal_nrw_scoopneck_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P04/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P04/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_slacks.f_tal_nrw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P04/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P04/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_dressFlats.f_tal_nrw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P04/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_LowPonytail.Hair_S_LowPonytail",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_006_nrw_FaceMesh_Hair_S_LowPonytail.GB_f_006_nrw_FaceMesh_Hair_S_LowPonytail"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_004/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Female/f_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Sparse_m_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_base.f_tal_ovw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_body.f_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P05/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_002/Face/f_002_nrw_FaceMesh.f_002_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P05/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P05/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P05/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P05/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P05/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P05/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_turtleneck_blazer.f_tal_ovw_turtleneck_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P05/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P05/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_skirt.f_tal_ovw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P05/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P05/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_loafers.f_tal_ovw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P05/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_002/Hair/Hair/Hair_S_Pixie.Hair_S_Pixie",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_002_nrw_FaceMesh_Hair_S_Pixie.GB_f_002_nrw_FaceMesh_Hair_S_Pixie"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_005/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Female/f_005/Hair/GroomBinding/Eyelashes_S_Fine_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding.Eyelashes_S_Fine_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_base.f_tal_ovw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_body.f_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P06/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_005/Face/f_005_nrw_FaceMesh.f_005_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P06/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P06/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P06/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P06/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P06/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P06/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_scoopneck.f_tal_ovw_scoopneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P06/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_skirt.f_tal_ovw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P06/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P06/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_dressFlats.f_tal_ovw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P06/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_005/Hair/Hair/Hair_M_BobCurly.Hair_M_BobCurly",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_005_nrw_FaceMesh_Hair_M_BobCurly.GB_f_005_nrw_FaceMesh_Hair_M_BobCurly"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_002/Hair/Hair/Eyelashes_L_ThickCurl.Eyelashes_L_ThickCurl",
+    "liaison": "/Game/Crowd/Character/Female/f_002/Hair/GroomBinding/Eyelashes_L_ThickCurl_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding.Eyelashes_L_ThickCurl_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_base.f_tal_unw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_body.f_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P07/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_001/Face/f_001_nrw_FaceMesh.f_001_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P07/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P07/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P07/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P07/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P07/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P07/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_turtleneck_blazer.f_tal_unw_turtleneck_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P07/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P07/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_slacks.f_tal_unw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P07/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P07/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_loafers.f_tal_unw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P07/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_Updo.Hair_S_Updo",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_001_nrw_FaceMesh_Hair_S_Updo.GB_f_001_nrw_FaceMesh_Hair_S_Updo"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Eyelashes_S_Thin.Eyelashes_S_Thin",
+    "liaison": "/Game/Crowd/Character/Female/f_003/Hair/GroomBinding/Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_base.f_tal_unw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_body.f_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P08/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_003/Face/f_003_nrw_FaceMesh.f_003_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P08/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P08/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P08/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P08/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P08/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P08/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_scoopneck_croppedJacket.f_tal_unw_scoopneck_croppedJacket",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P08/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P08/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_slacks.f_tal_unw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P08/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P08/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_oxfords.f_tal_unw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P08/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_LowPonytail.Hair_S_LowPonytail",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_003_nrw_FaceMesh_Hair_S_LowPonytail.GB_f_003_nrw_FaceMesh_Hair_S_LowPonytail"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_005/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Female/f_005/Hair/GroomBinding/Eyelashes_S_Fine_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding.Eyelashes_S_Fine_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_base.f_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_body.f_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P09/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_005/Face/f_005_nrw_FaceMesh.f_005_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P09/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P09/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P09/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P09/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P09/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P09/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_turtleneck.f_tal_nrw_turtleneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P09/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_skirt.f_tal_nrw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P09/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P09/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_oxfords.f_tal_nrw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P09/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_001/Hair/Hair/Hair_S_Coil.Hair_S_Coil",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_005_nrw_FaceMesh_Hair_S_Coil.GB_f_005_nrw_FaceMesh_Hair_S_Coil"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_001/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Female/f_001/Hair/GroomBinding/Eyelashes_L_SlightCurl_f_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_L_SlightCurl_f_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_base.f_tal_ovw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_body.f_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P10/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_002/Face/f_002_nrw_FaceMesh.f_002_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P10/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P10/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P10/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P10/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P10/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P10/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_buttonDown_blazer.f_tal_ovw_buttonDown_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P10/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P10/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_slacks.f_tal_ovw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P10/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P10/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_oxfords.f_tal_ovw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P10/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_005/Hair/Hair/Hair_M_BobCurly.Hair_M_BobCurly",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_002_nrw_FaceMesh_Hair_M_BobCurly.GB_f_002_nrw_FaceMesh_Hair_M_BobCurly"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Eyelashes_S_Thin.Eyelashes_S_Thin",
+    "liaison": "/Game/Crowd/Character/Female/f_003/Hair/GroomBinding/Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_base.m_tal_ovw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_body.m_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P11/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_003/Face/m_003_nrw_FaceMesh.m_003_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P11/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P11/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P11/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P11/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P11/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P11/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_buttonDown_blazer.m_tal_ovw_buttonDown_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P11/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P11/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_slacks.m_tal_ovw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P11/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P11/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_loafers.m_tal_ovw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P11/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Hair_S_CurlyFade.Hair_S_CurlyFade",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Hair_S_CurlyFade.GB_m_003_nrw_FaceMesh_Hair_S_CurlyFade"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Male/m_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Mustache_L_Wavy.Mustache_L_Wavy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Mustache_L_Wavy.GB_m_003_nrw_FaceMesh_Mustache_L_Wavy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Beard_S_Stubble.Beard_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Beard_S_Stubble.GB_m_003_nrw_FaceMesh_Beard_S_Stubble"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_base.m_tal_unw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_body.m_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P12/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_002/Face/m_002_nrw_FaceMesh.m_002_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P12/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P12/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P12/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P12/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P12/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P12/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_crewneck.m_tal_unw_crewneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P12/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_jeans.m_tal_unw_jeans",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P12/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P12/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_oxfords.m_tal_unw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P12/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Hair_M_SideSweptFringe.Hair_M_SideSweptFringe",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_002_nrw_FaceMesh_Hair_M_SideSweptFringe.GB_m_002_nrw_FaceMesh_Hair_M_SideSweptFringe"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Male/m_001/Hair/GroomBinding/Eyelashes_S_Fine_f_head_Archetype_Binding.Eyelashes_S_Fine_f_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Mustache_S_ChinStrap.Mustache_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_002_nrw_FaceMesh_Mustache_S_ChinStrap.GB_m_002_nrw_FaceMesh_Mustache_S_ChinStrap"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Beard_S_Full.Beard_S_Full",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_002_nrw_FaceMesh_Beard_S_Full.GB_m_002_nrw_FaceMesh_Beard_S_Full"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_base.m_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_body.m_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P13/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_001/Face/m_001_nrw_FaceMesh.m_001_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P13/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P13/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P13/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P13/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P13/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P13/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_crewneck_blazer.m_tal_nrw_crewneck_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P13/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P13/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_jeans.m_tal_nrw_jeans",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P13/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P13/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_oxfords.m_tal_nrw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P13/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_006/Hair/Hair/Hair_S_HairLoss.Hair_S_HairLoss",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_001_nrw_FaceMesh_Hair_S_HairLoss.GB_m_001_nrw_FaceMesh_Hair_S_HairLoss"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Male/m_001/Hair/GroomBinding/Eyelashes_S_Fine_f_head_Archetype_Binding.Eyelashes_S_Fine_f_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Mustache_L_Messy.Mustache_L_Messy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_001_nrw_FaceMesh_Mustache_L_Messy.GB_m_001_nrw_FaceMesh_Mustache_L_Messy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Goatee_S_ChinStrap.Goatee_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_001_nrw_FaceMesh_Goatee_S_ChinStrap.GB_m_001_nrw_FaceMesh_Goatee_S_ChinStrap"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_base.m_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_body.m_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P14/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_006/Face/m_006_nrw_FaceMesh.m_006_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P14/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P14/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P14/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P14/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P14/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P14/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_turtleneck.m_tal_nrw_turtleneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P14/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_jeans.m_tal_nrw_jeans",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P14/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P14/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_oxfords.m_tal_nrw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P14/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Hair_S_BuzzCut.Hair_S_BuzzCut",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Hair_S_BuzzCut.GB_m_006_nrw_FaceMesh_Hair_S_BuzzCut"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Male/m_002/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Mustache_L_Wavy.Mustache_L_Wavy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Mustache_L_Wavy.GB_m_006_nrw_FaceMesh_Mustache_L_Wavy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Beard_S_Stubble.Beard_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Beard_S_Stubble.GB_m_006_nrw_FaceMesh_Beard_S_Stubble"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_base.m_tal_ovw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_body.m_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P15/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_005/Face/m_005_nrw_FaceMesh.m_005_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P15/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P15/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P15/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P15/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P15/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P15/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_turtleneck_blazer.m_tal_ovw_turtleneck_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P15/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P15/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_slacks.m_tal_ovw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P15/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P15/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_loafers.m_tal_ovw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P15/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Hair_S_CurlyFade.Hair_S_CurlyFade",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Hair_S_CurlyFade.GB_m_005_nrw_FaceMesh_Hair_S_CurlyFade"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Male/m_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Mustache_S_Stubble.Mustache_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Mustache_S_Stubble.GB_m_005_nrw_FaceMesh_Mustache_S_Stubble"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Beard_S_Full.Beard_S_Full",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Beard_S_Full.GB_m_005_nrw_FaceMesh_Beard_S_Full"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_base.m_tal_unw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_body.m_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P16/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_005/Face/m_005_nrw_FaceMesh.m_005_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P16/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P16/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P16/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P16/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P16/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P16/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_buttonDown_tie.m_tal_unw_buttonDown_tie",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P16/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P16/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_slacks_belt.m_tal_unw_slacks_belt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P16/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P16/MI_Additional_Bottom_1.MI_Additional_Bottom_1",
+     "/Game/Crowd/Cuits/P16/MI_Additional_Bottom_2.MI_Additional_Bottom_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_loafers.m_tal_ovw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P16/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Hair_S_AfroFade.Hair_S_AfroFade",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Hair_S_AfroFade.GB_m_005_nrw_FaceMesh_Hair_S_AfroFade"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Male/m_001/Hair/GroomBinding/Eyelashes_S_Fine_f_head_Archetype_Binding.Eyelashes_S_Fine_f_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Mustache_L_Wavy.Mustache_L_Wavy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Mustache_L_Wavy.GB_m_005_nrw_FaceMesh_Mustache_L_Wavy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Beard_S_Full.Beard_S_Full",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Beard_S_Full.GB_m_005_nrw_FaceMesh_Beard_S_Full"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_base.m_tal_unw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_body.m_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P17/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_004/Face/m_004_nrw_FaceMesh.m_004_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P17/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P17/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P17/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P17/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P17/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P17/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_buttonDown_tie_blazer.m_tal_unw_buttonDown_tie_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P17/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P17/MI_Additional_Top_1.MI_Additional_Top_1",
+     "/Game/Crowd/Cuits/P17/MI_Additional_Top_2.MI_Additional_Top_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_slacks.m_tal_unw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P17/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P17/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_oxfords.m_tal_unw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P17/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_006/Hair/Hair/Hair_S_HairLoss.Hair_S_HairLoss",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Hair_S_HairLoss.GB_m_004_nrw_FaceMesh_Hair_S_HairLoss"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Male/m_002/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Mustache_S_ChinStrap.Mustache_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Mustache_S_ChinStrap.GB_m_004_nrw_FaceMesh_Mustache_S_ChinStrap"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Goatee_S_ChinStrap.Goatee_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Goatee_S_ChinStrap.GB_m_004_nrw_FaceMesh_Goatee_S_ChinStrap"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_base.m_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_body.m_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P18/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_003/Face/m_003_nrw_FaceMesh.m_003_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P18/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P18/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P18/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P18/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P18/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P18/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_buttonOpen.m_tal_nrw_buttonOpen",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P18/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_slacks.m_tal_nrw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P18/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P18/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_loafers.m_tal_nrw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P18/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Hair_S_CurlyFade.Hair_S_CurlyFade",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Hair_S_CurlyFade.GB_m_003_nrw_FaceMesh_Hair_S_CurlyFade"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Male/m_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Mustache_L_Messy.Mustache_L_Messy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Mustache_L_Messy.GB_m_003_nrw_FaceMesh_Mustache_L_Messy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Beard_S_Stubble.Beard_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Beard_S_Stubble.GB_m_003_nrw_FaceMesh_Beard_S_Stubble"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_base.m_tal_ovw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_body.m_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P19/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_002/Face/m_002_nrw_FaceMesh.m_002_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P19/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P19/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P19/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P19/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P19/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P19/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_buttonDown_tie_vest_blazer.m_tal_ovw_buttonDown_tie_vest_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P19/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P19/MI_Additional_Top_1.MI_Additional_Top_1",
+     "/Game/Crowd/Cuits/P19/MI_Additional_Top_2.MI_Additional_Top_2",
+     "/Game/Crowd/Cuits/P19/MI_Additional_Top_3.MI_Additional_Top_3"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_slacks.m_tal_ovw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P19/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P19/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_oxfords.m_tal_ovw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P19/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Hair_M_SideSweptFringe.Hair_M_SideSweptFringe",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_002_nrw_FaceMesh_Hair_M_SideSweptFringe.GB_m_002_nrw_FaceMesh_Hair_M_SideSweptFringe"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Male/m_001/Hair/GroomBinding/Eyelashes_S_Fine_f_head_Archetype_Binding.Eyelashes_S_Fine_f_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Mustache_L_Wavy.Mustache_L_Wavy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_002_nrw_FaceMesh_Mustache_L_Wavy.GB_m_002_nrw_FaceMesh_Mustache_L_Wavy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Beard_S_Full.Beard_S_Full",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_002_nrw_FaceMesh_Beard_S_Full.GB_m_002_nrw_FaceMesh_Beard_S_Full"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_base.m_tal_ovw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_body.m_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P20/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_001/Face/m_001_nrw_FaceMesh.m_001_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P20/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P20/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P20/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P20/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P20/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P20/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_buttonDown_tie_vest.m_tal_ovw_buttonDown_tie_vest",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P20/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P20/MI_Additional_Top_1.MI_Additional_Top_1",
+     "/Game/Crowd/Cuits/P20/MI_Additional_Top_2.MI_Additional_Top_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_slacks.m_tal_ovw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P20/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P20/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_loafers.m_tal_ovw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P20/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Hair_S_AfroFade.Hair_S_AfroFade",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_001_nrw_FaceMesh_Hair_S_AfroFade.GB_m_001_nrw_FaceMesh_Hair_S_AfroFade"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Male/m_002/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Mustache_S_Stubble.Mustache_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_001_nrw_FaceMesh_Mustache_S_Stubble.GB_m_001_nrw_FaceMesh_Mustache_S_Stubble"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Goatee_S_ChinStrap.Goatee_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_001_nrw_FaceMesh_Goatee_S_ChinStrap.GB_m_001_nrw_FaceMesh_Goatee_S_ChinStrap"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_base.m_tal_unw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_body.m_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P21/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_006/Face/m_006_nrw_FaceMesh.m_006_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P21/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P21/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P21/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P21/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P21/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P21/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_buttonOpen.m_tal_unw_buttonOpen",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P21/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_jeansLong_belt.m_tal_unw_jeansLong_belt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P21/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P21/MI_Additional_Bottom_1.MI_Additional_Bottom_1",
+     "/Game/Crowd/Cuits/P21/MI_Additional_Bottom_2.MI_Additional_Bottom_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_loafers.m_tal_unw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P21/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Hair_S_BuzzCut.Hair_S_BuzzCut",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Hair_S_BuzzCut.GB_m_006_nrw_FaceMesh_Hair_S_BuzzCut"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Male/m_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Mustache_L_Messy.Mustache_L_Messy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Mustache_L_Messy.GB_m_006_nrw_FaceMesh_Mustache_L_Messy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Goatee_S_ChinStrap.Goatee_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Goatee_S_ChinStrap.GB_m_006_nrw_FaceMesh_Goatee_S_ChinStrap"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_base.m_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_body.m_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P22/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_006/Face/m_006_nrw_FaceMesh.m_006_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P22/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P22/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P22/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P22/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P22/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P22/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_buttonDown.m_tal_nrw_buttonDown",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P22/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_jeans_belt.m_tal_nrw_jeans_belt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P22/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P22/MI_Additional_Bottom_1.MI_Additional_Bottom_1",
+     "/Game/Crowd/Cuits/P22/MI_Additional_Bottom_2.MI_Additional_Bottom_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_loafers.m_tal_nrw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P22/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Hair_S_CurlyFade.Hair_S_CurlyFade",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Hair_S_CurlyFade.GB_m_006_nrw_FaceMesh_Hair_S_CurlyFade"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Male/m_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Mustache_S_ChinStrap.Mustache_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Mustache_S_ChinStrap.GB_m_006_nrw_FaceMesh_Mustache_S_ChinStrap"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Beard_S_Stubble.Beard_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Beard_S_Stubble.GB_m_006_nrw_FaceMesh_Beard_S_Stubble"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_base.m_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_body.m_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P23/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_005/Face/m_005_nrw_FaceMesh.m_005_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P23/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P23/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P23/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P23/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P23/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P23/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_buttonOpen_blazer.m_tal_nrw_buttonOpen_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P23/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P23/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_jeansLong.m_tal_nrw_jeansLong",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P23/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P23/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_oxfords.m_tal_nrw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P23/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Hair_S_AfroFade.Hair_S_AfroFade",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Hair_S_AfroFade.GB_m_005_nrw_FaceMesh_Hair_S_AfroFade"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Male/m_001/Hair/GroomBinding/Eyelashes_S_Fine_f_head_Archetype_Binding.Eyelashes_S_Fine_f_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Mustache_S_Stubble.Mustache_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Mustache_S_Stubble.GB_m_005_nrw_FaceMesh_Mustache_S_Stubble"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Beard_S_Full.Beard_S_Full",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Beard_S_Full.GB_m_005_nrw_FaceMesh_Beard_S_Full"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_base.f_tal_ovw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_body.f_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P24/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_004/Face/f_004_nrw_FaceMesh.f_004_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P24/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P24/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P24/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P24/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P24/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P24/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_turtleneck.f_tal_ovw_turtleneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P24/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_skirt.f_tal_ovw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P24/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P24/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_oxfords.f_tal_ovw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P24/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_005/Hair/Hair/Hair_M_BobCurly.Hair_M_BobCurly",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_004_nrw_FaceMesh_Hair_M_BobCurly.GB_f_004_nrw_FaceMesh_Hair_M_BobCurly"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Eyelashes_S_Thin.Eyelashes_S_Thin",
+    "liaison": "/Game/Crowd/Character/Female/f_003/Hair/GroomBinding/Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_base.f_tal_ovw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_body.f_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P25/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_006/Face/f_006_nrw_FaceMesh.f_006_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P25/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P25/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P25/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P25/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P25/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P25/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_buttonDown_blazer.f_tal_ovw_buttonDown_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P25/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P25/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_slacks.f_tal_ovw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P25/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P25/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_oxfords.f_tal_ovw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P25/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_LowPonytail.Hair_S_LowPonytail",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_006_nrw_FaceMesh_Hair_S_LowPonytail.GB_f_006_nrw_FaceMesh_Hair_S_LowPonytail"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_005/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Female/f_005/Hair/GroomBinding/Eyelashes_S_Fine_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding.Eyelashes_S_Fine_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_base.f_tal_unw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_body.f_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P26/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_003/Face/f_003_nrw_FaceMesh.f_003_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P26/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P26/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P26/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P26/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P26/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P26/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_turtleneck.f_tal_unw_turtleneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P26/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_jeans_belt.f_tal_unw_jeans_belt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P26/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P26/MI_Additional_Bottom_1.MI_Additional_Bottom_1",
+     "/Game/Crowd/Cuits/P26/MI_Additional_Bottom_2.MI_Additional_Bottom_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_oxfords.f_tal_unw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P26/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_002/Hair/Hair/Hair_S_Pixie.Hair_S_Pixie",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_003_nrw_FaceMesh_Hair_S_Pixie.GB_f_003_nrw_FaceMesh_Hair_S_Pixie"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_001/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Female/f_001/Hair/GroomBinding/Eyelashes_L_SlightCurl_f_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_L_SlightCurl_f_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_base.f_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_body.f_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P27/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_005/Face/f_005_nrw_FaceMesh.f_005_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P27/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P27/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P27/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P27/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P27/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P27/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_buttonDown_blazer.f_tal_nrw_buttonDown_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P27/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P27/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_skirt.f_tal_nrw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P27/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P27/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_dressFlats.f_tal_nrw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P27/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_001/Hair/Hair/Hair_S_Coil.Hair_S_Coil",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_005_nrw_FaceMesh_Hair_S_Coil.GB_f_005_nrw_FaceMesh_Hair_S_Coil"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Eyelashes_S_Thin.Eyelashes_S_Thin",
+    "liaison": "/Game/Crowd/Character/Female/f_003/Hair/GroomBinding/Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_base.f_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_body.f_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P28/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_001/Face/f_001_nrw_FaceMesh.f_001_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P28/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P28/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P28/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P28/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P28/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P28/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_scoopneck_blazer.f_tal_nrw_scoopneck_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P28/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P28/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_skirt.f_tal_nrw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P28/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P28/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_dressFlats.f_tal_nrw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P28/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_Updo.Hair_S_Updo",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_001_nrw_FaceMesh_Hair_S_Updo.GB_f_001_nrw_FaceMesh_Hair_S_Updo"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_004/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Female/f_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Sparse_m_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_base.f_tal_ovw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_body.f_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P29/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_003/Face/f_003_nrw_FaceMesh.f_003_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P29/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P29/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P29/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P29/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P29/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P29/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_buttonOpen_blazer.f_tal_ovw_buttonOpen_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P29/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P29/MI_Additional_Top_1.MI_Additional_Top_1",
+     "/Game/Crowd/Cuits/P29/MI_Additional_Top_2.MI_Additional_Top_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_jeans.f_tal_ovw_jeans",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P29/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P29/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_dressFlats.f_tal_ovw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P29/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_LowPonytail.Hair_S_LowPonytail",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_003_nrw_FaceMesh_Hair_S_LowPonytail.GB_f_003_nrw_FaceMesh_Hair_S_LowPonytail"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_001/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Female/f_001/Hair/GroomBinding/Eyelashes_L_SlightCurl_f_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_L_SlightCurl_f_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_base.f_tal_unw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_body.f_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P30/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_006/Face/f_006_nrw_FaceMesh.f_006_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P30/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P30/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_006/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P30/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P30/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P30/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P30/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_scoopneck.f_tal_unw_scoopneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P30/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_slacks_belt.f_tal_unw_slacks_belt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P30/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P30/MI_Additional_Bottom_1.MI_Additional_Bottom_1",
+     "/Game/Crowd/Cuits/P30/MI_Additional_Bottom_2.MI_Additional_Bottom_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_loafers.f_tal_unw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P30/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_001/Hair/Hair/Hair_S_Coil.Hair_S_Coil",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_006_nrw_FaceMesh_Hair_S_Coil.GB_f_006_nrw_FaceMesh_Hair_S_Coil"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_002/Hair/Hair/Eyelashes_L_ThickCurl.Eyelashes_L_ThickCurl",
+    "liaison": "/Game/Crowd/Character/Female/f_002/Hair/GroomBinding/Eyelashes_L_ThickCurl_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding.Eyelashes_L_ThickCurl_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_base.f_tal_unw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_body.f_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P31/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_002/Face/f_002_nrw_FaceMesh.f_002_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P31/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P31/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P31/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P31/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P31/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P31/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_buttonOpen.f_tal_unw_buttonOpen",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P31/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_skirt.f_tal_unw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P31/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P31/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_dressFlats.f_tal_unw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P31/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_005/Hair/Hair/Hair_M_BobCurly.Hair_M_BobCurly",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_002_nrw_FaceMesh_Hair_M_BobCurly.GB_f_002_nrw_FaceMesh_Hair_M_BobCurly"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_004/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Female/f_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Sparse_m_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_base.f_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_body.f_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P32/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_004/Face/f_004_nrw_FaceMesh.f_004_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P32/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P32/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_004/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P32/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P32/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P32/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P32/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_scoopneck_croppedJacket.f_tal_nrw_scoopneck_croppedJacket",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P32/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P32/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_skirt.f_tal_nrw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P32/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P32/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_oxfords.f_tal_nrw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P32/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_Updo.Hair_S_Updo",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_004_nrw_FaceMesh_Hair_S_Updo.GB_f_004_nrw_FaceMesh_Hair_S_Updo"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_005/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Female/f_005/Hair/GroomBinding/Eyelashes_S_Fine_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding.Eyelashes_S_Fine_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_base.f_tal_ovw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_body.f_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P33/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_001/Face/f_001_nrw_FaceMesh.f_001_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P33/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P33/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_001/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P33/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P33/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P33/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P33/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_buttonDown.f_tal_ovw_buttonDown",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P33/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_slacks_belt.f_tal_ovw_slacks_belt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P33/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P33/MI_Additional_Bottom_1.MI_Additional_Bottom_1",
+     "/Game/Crowd/Cuits/P33/MI_Additional_Bottom_2.MI_Additional_Bottom_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_dressFlats.f_tal_ovw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P33/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_002/Hair/Hair/Hair_S_Pixie.Hair_S_Pixie",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_001_nrw_FaceMesh_Hair_S_Pixie.GB_f_001_nrw_FaceMesh_Hair_S_Pixie"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_002/Hair/Hair/Eyelashes_L_ThickCurl.Eyelashes_L_ThickCurl",
+    "liaison": "/Game/Crowd/Character/Female/f_002/Hair/GroomBinding/Eyelashes_L_ThickCurl_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding.Eyelashes_L_ThickCurl_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_base.f_tal_ovw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_body.f_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P34/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_003/Face/f_003_nrw_FaceMesh.f_003_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P34/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P34/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_003/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P34/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P34/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P34/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P34/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_scoopneck_blazer.f_tal_ovw_scoopneck_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P34/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P34/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_slacks.f_tal_ovw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P34/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P34/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/OverWeight/Meshes/f_tal_ovw_dressFlats.f_tal_ovw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P34/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_001/Hair/Hair/Hair_S_Coil.Hair_S_Coil",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_003_nrw_FaceMesh_Hair_S_Coil.GB_f_003_nrw_FaceMesh_Hair_S_Coil"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Eyelashes_S_Thin.Eyelashes_S_Thin",
+    "liaison": "/Game/Crowd/Character/Female/f_003/Hair/GroomBinding/Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Thin_m_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_base.f_tal_unw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_body.f_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P35/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_005/Face/f_005_nrw_FaceMesh.f_005_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P35/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P35/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_005/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P35/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P35/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P35/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P35/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_turtleneck_blazer.f_tal_unw_turtleneck_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P35/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P35/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_skirt.f_tal_unw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P35/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P35/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/UnderWeight/Meshes/f_tal_unw_loafers.f_tal_unw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P35/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_Updo.Hair_S_Updo",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_005_nrw_FaceMesh_Hair_S_Updo.GB_f_005_nrw_FaceMesh_Hair_S_Updo"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_005/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Female/f_005/Hair/GroomBinding/Eyelashes_S_Fine_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding.Eyelashes_S_Fine_f_med_nrw_head_skmesh_lod0_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_base.f_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_body.f_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P36/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Female/f_002/Face/f_002_nrw_FaceMesh.f_002_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P36/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P36/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Female/f_002/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P36/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P36/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P36/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P36/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_scoopneck.f_tal_nrw_scoopneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P36/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_skirt.f_tal_nrw_skirt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P36/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P36/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Female/NormalWeight/Meshes/f_tal_nrw_dressFlats.f_tal_nrw_dressFlats",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P36/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Female/f_003/Hair/Hair/Hair_S_LowPonytail.Hair_S_LowPonytail",
+    "liaison": "/Game/Crowd/Character/Female/GroomBindings/GB_f_002_nrw_FaceMesh_Hair_S_LowPonytail.GB_f_002_nrw_FaceMesh_Hair_S_LowPonytail"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Female/f_001/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Female/f_001/Hair/GroomBinding/Eyelashes_L_SlightCurl_f_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_L_SlightCurl_f_med_nrw_head_skmesh_Face_Archetype_Binding"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "f"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_base.m_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_body.m_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P37/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_005/Face/m_005_nrw_FaceMesh.m_005_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P37/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P37/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P37/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P37/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P37/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P37/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_buttonDown_blazer.m_tal_nrw_buttonDown_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P37/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P37/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_slacks.m_tal_nrw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P37/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P37/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_loafers.m_tal_nrw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P37/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Hair_S_AfroFade.Hair_S_AfroFade",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Hair_S_AfroFade.GB_m_005_nrw_FaceMesh_Hair_S_AfroFade"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Male/m_002/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Mustache_L_Wavy.Mustache_L_Wavy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Mustache_L_Wavy.GB_m_005_nrw_FaceMesh_Mustache_L_Wavy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Beard_S_Stubble.Beard_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Beard_S_Stubble.GB_m_005_nrw_FaceMesh_Beard_S_Stubble"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_base.m_tal_ovw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_body.m_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P38/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_004/Face/m_004_nrw_FaceMesh.m_004_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P38/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P38/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P38/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P38/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P38/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P38/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_crewneck.m_tal_ovw_crewneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P38/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_jeans.m_tal_ovw_jeans",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P38/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P38/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_oxfords.m_tal_ovw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P38/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_006/Hair/Hair/Hair_S_HairLoss.Hair_S_HairLoss",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Hair_S_HairLoss.GB_m_004_nrw_FaceMesh_Hair_S_HairLoss"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Male/m_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Mustache_S_ChinStrap.Mustache_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Mustache_S_ChinStrap.GB_m_004_nrw_FaceMesh_Mustache_S_ChinStrap"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Beard_S_Full.Beard_S_Full",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Beard_S_Full.GB_m_004_nrw_FaceMesh_Beard_S_Full"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_base.m_tal_ovw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_body.m_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P39/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_004/Face/m_004_nrw_FaceMesh.m_004_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P39/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P39/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P39/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P39/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P39/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P39/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_crewneck_blazer.m_tal_ovw_crewneck_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P39/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P39/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_jeans.m_tal_ovw_jeans",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P39/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P39/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_oxfords.m_tal_ovw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P39/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Hair_S_BuzzCut.Hair_S_BuzzCut",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Hair_S_BuzzCut.GB_m_004_nrw_FaceMesh_Hair_S_BuzzCut"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Male/m_001/Hair/GroomBinding/Eyelashes_S_Fine_f_head_Archetype_Binding.Eyelashes_S_Fine_f_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Mustache_L_Messy.Mustache_L_Messy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Mustache_L_Messy.GB_m_004_nrw_FaceMesh_Mustache_L_Messy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Goatee_S_ChinStrap.Goatee_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Goatee_S_ChinStrap.GB_m_004_nrw_FaceMesh_Goatee_S_ChinStrap"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_base.m_tal_unw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_body.m_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P40/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_003/Face/m_003_nrw_FaceMesh.m_003_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P40/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P40/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P40/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P40/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P40/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P40/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_turtleneck.m_tal_unw_turtleneck",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P40/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_jeans.m_tal_unw_jeans",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P40/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P40/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_oxfords.m_tal_unw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P40/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Hair_M_SideSweptFringe.Hair_M_SideSweptFringe",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Hair_M_SideSweptFringe.GB_m_003_nrw_FaceMesh_Hair_M_SideSweptFringe"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Male/m_002/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Mustache_L_Wavy.Mustache_L_Wavy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Mustache_L_Wavy.GB_m_003_nrw_FaceMesh_Mustache_L_Wavy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Beard_S_Stubble.Beard_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Beard_S_Stubble.GB_m_003_nrw_FaceMesh_Beard_S_Stubble"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_base.m_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_body.m_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P41/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_002/Face/m_002_nrw_FaceMesh.m_002_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P41/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P41/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_002/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P41/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P41/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P41/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P41/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_turtleneck_blazer.m_tal_nrw_turtleneck_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P41/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P41/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_slacks.m_tal_nrw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P41/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P41/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_loafers.m_tal_nrw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P41/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Hair_S_AfroFade.Hair_S_AfroFade",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_002_nrw_FaceMesh_Hair_S_AfroFade.GB_m_002_nrw_FaceMesh_Hair_S_AfroFade"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Male/m_002/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Mustache_S_Stubble.Mustache_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_002_nrw_FaceMesh_Mustache_S_Stubble.GB_m_002_nrw_FaceMesh_Mustache_S_Stubble"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Beard_S_Stubble.Beard_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_002_nrw_FaceMesh_Beard_S_Stubble.GB_m_002_nrw_FaceMesh_Beard_S_Stubble"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_base.m_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_body.m_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P42/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_001/Face/m_001_nrw_FaceMesh.m_001_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P42/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P42/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_001/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P42/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P42/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P42/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P42/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_buttonDown_tie.m_tal_nrw_buttonDown_tie",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P42/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P42/MI_Additional_Top_1.MI_Additional_Top_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_slacks_belt.m_tal_nrw_slacks_belt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P42/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P42/MI_Additional_Bottom_1.MI_Additional_Bottom_1",
+     "/Game/Crowd/Cuits/P42/MI_Additional_Bottom_2.MI_Additional_Bottom_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_loafers.m_tal_nrw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P42/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Hair_S_BuzzCut.Hair_S_BuzzCut",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_001_nrw_FaceMesh_Hair_S_BuzzCut.GB_m_001_nrw_FaceMesh_Hair_S_BuzzCut"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Male/m_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Mustache_L_Messy.Mustache_L_Messy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_001_nrw_FaceMesh_Mustache_L_Messy.GB_m_001_nrw_FaceMesh_Mustache_L_Messy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Beard_S_Full.Beard_S_Full",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_001_nrw_FaceMesh_Beard_S_Full.GB_m_001_nrw_FaceMesh_Beard_S_Full"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_base.m_tal_ovw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_body.m_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P43/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_006/Face/m_006_nrw_FaceMesh.m_006_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P43/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P43/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P43/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P43/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P43/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P43/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_buttonDown_tie_blazer.m_tal_ovw_buttonDown_tie_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P43/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P43/MI_Additional_Top_1.MI_Additional_Top_1",
+     "/Game/Crowd/Cuits/P43/MI_Additional_Top_2.MI_Additional_Top_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_slacks.m_tal_ovw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P43/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P43/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_oxfords.m_tal_ovw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P43/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Hair_S_CurlyFade.Hair_S_CurlyFade",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Hair_S_CurlyFade.GB_m_006_nrw_FaceMesh_Hair_S_CurlyFade"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Male/m_001/Hair/GroomBinding/Eyelashes_S_Fine_f_head_Archetype_Binding.Eyelashes_S_Fine_f_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Mustache_S_ChinStrap.Mustache_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Mustache_S_ChinStrap.GB_m_006_nrw_FaceMesh_Mustache_S_ChinStrap"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Goatee_S_ChinStrap.Goatee_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Goatee_S_ChinStrap.GB_m_006_nrw_FaceMesh_Goatee_S_ChinStrap"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_base.m_tal_unw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_body.m_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P44/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_006/Face/m_006_nrw_FaceMesh.m_006_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P44/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P44/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_006/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P44/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P44/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P44/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P44/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_buttonOpen.m_tal_unw_buttonOpen",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P44/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_slacks.m_tal_unw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P44/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P44/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_loafers.m_tal_ovw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P44/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Hair_M_SideSweptFringe.Hair_M_SideSweptFringe",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Hair_M_SideSweptFringe.GB_m_006_nrw_FaceMesh_Hair_M_SideSweptFringe"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Male/m_002/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Mustache_L_Messy.Mustache_L_Messy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Mustache_L_Messy.GB_m_006_nrw_FaceMesh_Mustache_L_Messy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Beard_S_Stubble.Beard_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_006_nrw_FaceMesh_Beard_S_Stubble.GB_m_006_nrw_FaceMesh_Beard_S_Stubble"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_base.m_tal_unw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_body.m_tal_unw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P45/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_005/Face/m_005_nrw_FaceMesh.m_005_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P45/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P45/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_005/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P45/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P45/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P45/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P45/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_buttonDown_tie_vest_blazer.m_tal_unw_buttonDown_tie_vest_blazer",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P45/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P45/MI_Additional_Top_1.MI_Additional_Top_1",
+     "/Game/Crowd/Cuits/P45/MI_Additional_Top_2.MI_Additional_Top_2",
+     "/Game/Crowd/Cuits/P45/MI_Additional_Top_3.MI_Additional_Top_3"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_slacks.m_tal_unw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P45/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P45/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/UnderWeight/Meshes/m_tal_unw_oxfords.m_tal_unw_oxfords",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P45/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_006/Hair/Hair/Hair_S_HairLoss.Hair_S_HairLoss",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Hair_S_HairLoss.GB_m_005_nrw_FaceMesh_Hair_S_HairLoss"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Eyelashes_L_SlightCurl.Eyelashes_L_SlightCurl",
+    "liaison": "/Game/Crowd/Character/Male/m_004/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Mustache_L_Wavy.Mustache_L_Wavy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Mustache_L_Wavy.GB_m_005_nrw_FaceMesh_Mustache_L_Wavy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Beard_S_Full.Beard_S_Full",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_005_nrw_FaceMesh_Beard_S_Full.GB_m_005_nrw_FaceMesh_Beard_S_Full"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_base.m_tal_nrw_base",
+    "materiaux": [
+     "/Game/Material/M_DebugPink.M_DebugPink"
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_body.m_tal_nrw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P46/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_004/Face/m_004_nrw_FaceMesh.m_004_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P46/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P46/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_004/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P46/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P46/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P46/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P46/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_buttonDown_tie_vest.m_tal_nrw_buttonDown_tie_vest",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P46/MI_Additional_Top_0.MI_Additional_Top_0",
+     "/Game/Crowd/Cuits/P46/MI_Additional_Top_1.MI_Additional_Top_1",
+     "/Game/Crowd/Cuits/P46/MI_Additional_Top_2.MI_Additional_Top_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_slacks.m_tal_nrw_slacks",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P46/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P46/MI_Additional_Bottom_1.MI_Additional_Bottom_1"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/NormalWeight/Meshes/m_tal_nrw_loafers.m_tal_nrw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P46/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_004/Hair/Hair/Hair_S_BuzzCut.Hair_S_BuzzCut",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Hair_S_BuzzCut.GB_m_004_nrw_FaceMesh_Hair_S_BuzzCut"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Eyelashes_S_Fine.Eyelashes_S_Fine",
+    "liaison": "/Game/Crowd/Character/Male/m_001/Hair/GroomBinding/Eyelashes_S_Fine_f_head_Archetype_Binding.Eyelashes_S_Fine_f_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_001/Hair/Hair/Mustache_S_Stubble.Mustache_S_Stubble",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Mustache_S_Stubble.GB_m_004_nrw_FaceMesh_Mustache_S_Stubble"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Beard_S_Full.Beard_S_Full",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_004_nrw_FaceMesh_Beard_S_Full.GB_m_004_nrw_FaceMesh_Beard_S_Full"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ },
+ {
+  "pieces": [
+   {
+    "emplacement": "CharacterMesh0",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_base.m_tal_ovw_base",
+    "materiaux": [
+     null
+    ]
+   },
+   {
+    "emplacement": "Additional_Body",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_body.m_tal_ovw_body",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P47/MI_Additional_Body_0.MI_Additional_Body_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Head",
+    "maillage": "/Game/Crowd/Character/Male/m_003/Face/m_003_nrw_FaceMesh.m_003_nrw_FaceMesh",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P47/MI_Additional_Head_0.MI_Additional_Head_0",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_TeethCharacterCreator_Inst.M_TeethCharacterCreator_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeRefractive_Inst_L.M_EyeRefractive_Inst_L",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeRefractive_Inst_R.M_EyeRefractive_Inst_R",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_EyeOcclusion_Inst.M_EyeOcclusion_Inst",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyelashLowerLODs_Inst.M_EyelashLowerLODs_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_lacrimal_fluid_Inst.M_lacrimal_fluid_Inst",
+     "/Game/Crowd/Character/Shared/Materials/MetaHuman/M_Cartilage.M_Cartilage",
+     "/Game/Crowd/Cuits/P47/MI_Additional_Head_9.MI_Additional_Head_9",
+     "/Game/Crowd/Character/Male/m_003/Materials/M_EyeLash_HigherLODs_Inst.M_EyeLash_HigherLODs_Inst",
+     "/Game/Crowd/Cuits/P47/MI_Additional_Head_11.MI_Additional_Head_11",
+     "/Game/Crowd/Cuits/P47/MI_Additional_Head_12.MI_Additional_Head_12",
+     "/Game/Crowd/Cuits/P47/MI_Additional_Head_13.MI_Additional_Head_13",
+     "/Game/Crowd/Cuits/P47/MI_Additional_Head_14.MI_Additional_Head_14"
+    ]
+   },
+   {
+    "emplacement": "Additional_Top",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_buttonOpen.m_tal_ovw_buttonOpen",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P47/MI_Additional_Top_0.MI_Additional_Top_0"
+    ]
+   },
+   {
+    "emplacement": "Additional_Bottom",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_jeansLong_belt.m_tal_ovw_jeansLong_belt",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P47/MI_Additional_Bottom_0.MI_Additional_Bottom_0",
+     "/Game/Crowd/Cuits/P47/MI_Additional_Bottom_1.MI_Additional_Bottom_1",
+     "/Game/Crowd/Cuits/P47/MI_Additional_Bottom_2.MI_Additional_Bottom_2"
+    ]
+   },
+   {
+    "emplacement": "Additional_Shoes",
+    "maillage": "/Game/Crowd/Character/Male/OverWeight/Meshes/m_tal_ovw_loafers.m_tal_ovw_loafers",
+    "materiaux": [
+     "/Game/Crowd/Cuits/P47/MI_Additional_Shoes_0.MI_Additional_Shoes_0"
+    ]
+   }
+  ],
+  "cheveux": [
+   {
+    "emplacement": "Groom_Hair",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Hair_M_SideSweptFringe.Hair_M_SideSweptFringe",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Hair_M_SideSweptFringe.GB_m_003_nrw_FaceMesh_Hair_M_SideSweptFringe"
+   },
+   {
+    "emplacement": "Groom_Eyelashes",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+    "liaison": "/Game/Crowd/Character/Male/m_002/Hair/GroomBinding/Eyelashes_S_Sparse_m_head_Archetype_Binding.Eyelashes_S_Sparse_m_head_Archetype_Binding"
+   },
+   {
+    "emplacement": "Groom_Mustache",
+    "groom": "/Game/Crowd/Character/Male/m_002/Hair/Hair/Mustache_L_Messy.Mustache_L_Messy",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Mustache_L_Messy.GB_m_003_nrw_FaceMesh_Mustache_L_Messy"
+   },
+   {
+    "emplacement": "Groom_Beard",
+    "groom": "/Game/Crowd/Character/Male/m_003/Hair/Hair/Goatee_S_ChinStrap.Goatee_S_ChinStrap",
+    "liaison": "/Game/Crowd/Character/Male/GroomBindings/GB_m_003_nrw_FaceMesh_Goatee_S_ChinStrap.GB_m_003_nrw_FaceMesh_Goatee_S_ChinStrap"
+   }
+  ],
+  "accessoire": null,
+  "sexe": "m"
+ }
+]

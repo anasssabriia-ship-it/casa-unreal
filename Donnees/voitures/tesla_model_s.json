@@ -1,0 +1,148 @@
+{
+ "nom": "tesla_model_s",
+ "titre": "Tesla Model S",
+ "caisse": "/Game/Casa/Voitures/tesla_model_s/SK_tesla_model_s.SK_tesla_model_s",
+ "physique": "/Game/Casa/Voitures/tesla_model_s/PA_tesla_model_s.PA_tesla_model_s",
+ "roue": "/Game/Casa/Voitures/tesla_model_s/SM_tesla_model_s_wheel_fl.SM_tesla_model_s_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/tesla_model_s/SM_tesla_model_s_wheel_fl.SM_tesla_model_s_wheel_fl",
+  "/Game/Casa/Voitures/tesla_model_s/SM_tesla_model_s_wheel_fr.SM_tesla_model_s_wheel_fr",
+  "/Game/Casa/Voitures/tesla_model_s/SM_tesla_model_s_wheel_rl.SM_tesla_model_s_wheel_rl",
+  "/Game/Casa/Voitures/tesla_model_s/SM_tesla_model_s_wheel_rr.SM_tesla_model_s_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/tesla_model_s/SM_tesla_model_s_porte.SM_tesla_model_s_porte",
+ "charniere": [
+  88.28,
+  -95.58,
+  69.45
+ ],
+ "rayon_roue": 37.0,
+ "rayons_roues": [
+  37.03,
+  37.03,
+  37.03,
+  37.03
+ ],
+ "roues": [
+  [
+   151.74,
+   -85.24,
+   36.76
+  ],
+  [
+   151.86,
+   85.37,
+   36.76
+  ],
+  [
+   -150.12,
+   -85.48,
+   36.76
+  ],
+  [
+   -149.99,
+   85.61,
+   36.76
+  ]
+ ],
+ "W": 1.123,
+ "L": 2.543,
+ "toit": 1.476,
+ "cx": -0.072,
+ "sol": -0.003,
+ "siege": [
+  -24.06,
+  -48.29,
+  46.7
+ ],
+ "feux_arriere": [
+  [
+   -259.5,
+   -75.24,
+   98.59
+  ],
+  [
+   -259.5,
+   75.24,
+   98.59
+  ]
+ ],
+ "bras_camera": 655,
+ "masse": 2100,
+ "couple": 600,
+ "regime_max": 15000,
+ "ralenti": 0,
+ "montee": 14000,
+ "descente": 1000,
+ "rapports": [
+  1.0
+ ],
+ "pont": 9.73,
+ "traction": "integrale",
+ "vmax": 220,
+ "son": "electrique",
+ "contact": "Hatchback",
+ "volume_moteur": 0.65,
+ "couleurs": [
+  [
+   0.75,
+   0.75,
+   0.74
+  ],
+  [
+   0.4,
+   0.01,
+   0.012
+  ],
+  [
+   0.015,
+   0.015,
+   0.017
+  ],
+  [
+   0.02,
+   0.06,
+   0.25
+  ],
+  [
+   0.42,
+   0.43,
+   0.45
+  ]
+ ],
+ "ik_correction_entree_interieure": [
+  10,
+  -5,
+  0
+ ],
+ "courbe_couple": [
+  [
+   0,
+   1
+  ],
+  [
+   1000,
+   1
+  ],
+  [
+   5000,
+   1
+  ],
+  [
+   8000,
+   0.625
+  ],
+  [
+   12000,
+   0.4167
+  ],
+  [
+   15000,
+   0.3333
+  ]
+ ],
+ "asset_courbe_couple": "/Game/Casa/Voitures/Courbes/C_Couple_tesla_model_s.C_Couple_tesla_model_s",
+ "rapport_arriere": 1.0,
+ "temps_passage": 0.4,
+ "rendement_boite": 0.88
+}

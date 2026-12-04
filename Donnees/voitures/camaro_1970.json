@@ -1,0 +1,160 @@
+{
+ "nom": "camaro_1970",
+ "titre": "Chevrolet Camaro 1970 Pro Touring",
+ "caisse": "/Game/Casa/Voitures/camaro_1970/SK_camaro_1970.SK_camaro_1970",
+ "physique": "/Game/Casa/Voitures/camaro_1970/PA_camaro_1970.PA_camaro_1970",
+ "roue": "/Game/Casa/Voitures/camaro_1970/SM_camaro_1970_wheel_fl.SM_camaro_1970_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/camaro_1970/SM_camaro_1970_wheel_fl.SM_camaro_1970_wheel_fl",
+  "/Game/Casa/Voitures/camaro_1970/SM_camaro_1970_wheel_fr.SM_camaro_1970_wheel_fr",
+  "/Game/Casa/Voitures/camaro_1970/SM_camaro_1970_wheel_rl.SM_camaro_1970_wheel_rl",
+  "/Game/Casa/Voitures/camaro_1970/SM_camaro_1970_wheel_rr.SM_camaro_1970_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/camaro_1970/SM_camaro_1970_porte.SM_camaro_1970_porte",
+ "charniere": [
+  66.9,
+  -90.21,
+  56.24
+ ],
+ "rayon_roue": 33.8,
+ "rayons_roues": [
+  32.92,
+  33.4,
+  34.05,
+  34.61
+ ],
+ "roues": [
+  [
+   143.04,
+   -76.62,
+   34.08
+  ],
+  [
+   142.97,
+   76.53,
+   33.4
+  ],
+  [
+   -128.47,
+   -72.56,
+   36.11
+  ],
+  [
+   -130.8,
+   72.47,
+   35.38
+  ]
+ ],
+ "W": 0.97,
+ "L": 2.307,
+ "toit": 1.197,
+ "cx": 0.0,
+ "sol": 0.0,
+ "siege": [
+  -55.0,
+  -41.71,
+  22.0
+ ],
+ "feux_arriere": [
+  [
+   -228.7,
+   -64.99,
+   80.2
+  ],
+  [
+   -228.7,
+   64.99,
+   80.2
+  ]
+ ],
+ "bras_camera": 594,
+ "masse": 1550,
+ "couple": 610,
+ "regime_max": 6600,
+ "ralenti": 750,
+ "montee": 5800,
+ "descente": 2800,
+ "rapports": [
+  2.97,
+  2.07,
+  1.43,
+  1.0,
+  0.84,
+  0.57
+ ],
+ "pont": 3.73,
+ "traction": "propulsion",
+ "vmax": 260,
+ "son": "sport",
+ "contact": "SportsCar",
+ "volume_moteur": 1.1,
+ "couleurs": [
+  [
+   0.32,
+   0.012,
+   0.008
+  ],
+  [
+   0.015,
+   0.015,
+   0.017
+  ],
+  [
+   0.02,
+   0.05,
+   0.18
+  ],
+  [
+   0.55,
+   0.36,
+   0.02
+  ]
+ ],
+ "inclinaison_siege": 10,
+ "ik_correction_entree_interieure": [
+  5,
+  -3,
+  0
+ ],
+ "courbe_couple": [
+  [
+   0,
+   0.2
+  ],
+  [
+   750,
+   0.45
+  ],
+  [
+   1500,
+   0.68
+  ],
+  [
+   2500,
+   0.86
+  ],
+  [
+   3500,
+   0.96
+  ],
+  [
+   4500,
+   1.0
+  ],
+  [
+   5200,
+   0.97
+  ],
+  [
+   6000,
+   0.88
+  ],
+  [
+   6600,
+   0.72
+  ]
+ ],
+ "rapport_arriere": 3.28,
+ "temps_passage": 0.35,
+ "rendement_boite": 0.88
+}

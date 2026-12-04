@@ -1,0 +1,90 @@
+{
+ "nom": "alfa_romeo_sz",
+ "titre": "Alfa Romeo SZ",
+ "caisse": "/Game/Casa/Voitures/alfa_romeo_sz/SK_alfa_romeo_sz.SK_alfa_romeo_sz",
+ "physique": "/Game/Casa/Voitures/alfa_romeo_sz/PA_alfa_romeo_sz.PA_alfa_romeo_sz",
+ "roue": "/Game/Casa/Voitures/alfa_romeo_sz/SM_alfa_romeo_sz_wheel_fl.SM_alfa_romeo_sz_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/alfa_romeo_sz/SM_alfa_romeo_sz_wheel_fl.SM_alfa_romeo_sz_wheel_fl",
+  "/Game/Casa/Voitures/alfa_romeo_sz/SM_alfa_romeo_sz_wheel_fr.SM_alfa_romeo_sz_wheel_fr",
+  "/Game/Casa/Voitures/alfa_romeo_sz/SM_alfa_romeo_sz_wheel_rl.SM_alfa_romeo_sz_wheel_rl",
+  "/Game/Casa/Voitures/alfa_romeo_sz/SM_alfa_romeo_sz_wheel_rr.SM_alfa_romeo_sz_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/alfa_romeo_sz/SM_alfa_romeo_sz_porte.SM_alfa_romeo_sz_porte",
+ "charniere": [
+  75.5,
+  -87.19,
+  64.81
+ ],
+ "rayon_roue": 33.6,
+ "rayons_roues": [
+  33.55,
+  33.55,
+  33.55,
+  33.55
+ ],
+ "roues": [
+  [
+   116.95,
+   -68.98,
+   35.2
+  ],
+  [
+   116.98,
+   69.02,
+   35.2
+  ],
+  [
+   -134.12,
+   -68.43,
+   33.55
+  ],
+  [
+   -134.09,
+   68.47,
+   33.55
+  ]
+ ],
+ "W": 0.938,
+ "L": 2.04,
+ "toit": 1.379,
+ "cx": -0.0,
+ "sol": 0.0,
+ "siege": [
+  -41.21,
+  -40.33,
+  45.0
+ ],
+ "feux_arriere": [
+  [
+   -202.0,
+   -62.85,
+   92.39
+  ],
+  [
+   -202.0,
+   62.85,
+   92.39
+  ]
+ ],
+ "bras_camera": 525,
+ "masse": 1260,
+ "couple": 245,
+ "regime_max": 6500,
+ "ralenti": 850,
+ "montee": 6000,
+ "descente": 2600,
+ "rapports": [
+  3.5,
+  2.24,
+  1.52,
+  1.16,
+  0.95
+ ],
+ "pont": 3.73,
+ "traction": "propulsion",
+ "vmax": 245,
+ "son": "sport",
+ "contact": "SportsCar",
+ "volume_moteur": 1.0
+}

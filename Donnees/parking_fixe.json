@@ -1,0 +1,339 @@
+{
+ "masquer": "SM_parking_megarama_voitures",
+ "bachees": [
+  {
+   "pos": [
+    -326951.4,
+    78006.9,
+    -1.1
+   ],
+   "lacet": 31.72
+  },
+  {
+   "pos": [
+    -324849.6,
+    77949.9,
+    -1.1
+   ],
+   "lacet": -148.28
+  },
+  {
+   "pos": [
+    -334459.1,
+    76363.7,
+    -1.1
+   ],
+   "lacet": 31.72
+  },
+  {
+   "pos": [
+    -335332.8,
+    80169.2,
+    -1.1
+   ],
+   "lacet": -148.28
+  }
+ ],
+ "voitures": [
+  {
+   "pos": [
+    -334059.6,
+    86660.3,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "mercedes_a45",
+   "place": 48
+  },
+  {
+   "pos": [
+    -336309.9,
+    81742.3,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "car_lite",
+   "place": 182
+  },
+  {
+   "pos": [
+    -328621.3,
+    87847.3,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "bmw_m8",
+   "place": 165
+  },
+  {
+   "pos": [
+    -325491.8,
+    77555.1,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "mercedes_cls55",
+   "place": 710
+  },
+  {
+   "pos": [
+    -332907.5,
+    83845.6,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "ford_fusion",
+   "place": 198
+  },
+  {
+   "pos": [
+    -331328.5,
+    86996.7,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "mercedes_a45",
+   "place": 104
+  },
+  {
+   "pos": [
+    -334183.4,
+    83056.9,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "mercedes_cls55",
+   "place": 192
+  },
+  {
+   "pos": [
+    -330961.9,
+    80698.4,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "ford_fusion",
+   "place": 422
+  },
+  {
+   "pos": [
+    -329532.2,
+    75057.4,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "s600",
+   "place": 691
+  },
+  {
+   "pos": [
+    -324427.1,
+    83915.2,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "ford_fusion",
+   "place": 506
+  },
+  {
+   "pos": [
+    -324576.3,
+    75123.1,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "petit_taxi",
+   "place": 797
+  },
+  {
+   "pos": [
+    -327586.6,
+    71910.2,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "car_lite",
+   "place": 798
+  },
+  {
+   "pos": [
+    -325188.7,
+    79917.4,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "tesla_model_s",
+   "place": 637
+  },
+  {
+   "pos": [
+    -325858.4,
+    83853.3,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "cs_vehCar_vehicle07",
+   "place": 446
+  },
+  {
+   "pos": [
+    -328924.4,
+    85484.9,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "mercedes_a45",
+   "place": 272
+  },
+  {
+   "pos": [
+    -334002.4,
+    87518.6,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "bmw_m8",
+   "place": 11
+  },
+  {
+   "pos": [
+    -326644.0,
+    80369.8,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "honda_civic",
+   "place": 589
+  },
+  {
+   "pos": [
+    -328410.2,
+    82275.9,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "car_lite",
+   "place": 434
+  },
+  {
+   "pos": [
+    -329471.9,
+    87321.4,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "tesla_model_s",
+   "place": 161
+  },
+  {
+   "pos": [
+    -332088.6,
+    88701.7,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "mercedes_a45",
+   "place": 20
+  },
+  {
+   "pos": [
+    -327770.7,
+    88373.1,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "honda_civic",
+   "place": 169
+  },
+  {
+   "pos": [
+    -327766.0,
+    73151.3,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "cs_vehCar_vehicle07",
+   "place": 782
+  },
+  {
+   "pos": [
+    -326921.6,
+    83196.0,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "tesla_model_s",
+   "place": 441
+  },
+  {
+   "pos": [
+    -324060.5,
+    77616.9,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "tesla_model_s",
+   "place": 749
+  },
+  {
+   "pos": [
+    -332358.5,
+    87711.9,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "car_lite",
+   "place": 56
+  },
+  {
+   "pos": [
+    -330747.8,
+    86532.7,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "honda_civic",
+   "place": 155
+  },
+  {
+   "pos": [
+    -332604.4,
+    86207.9,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "car_lite",
+   "place": 98
+  },
+  {
+   "pos": [
+    -326915.4,
+    73677.1,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "ford_fusion",
+   "place": 786
+  },
+  {
+   "pos": [
+    -326978.8,
+    82337.7,
+    0.0
+   ],
+   "lacet": 121.73,
+   "modele": "petit_taxi",
+   "place": 494
+  },
+  {
+   "pos": [
+    -333816.8,
+    76758.6,
+    0.0
+   ],
+   "lacet": -58.27,
+   "modele": "mercedes_a45",
+   "place": 510
+  }
+ ]
+}

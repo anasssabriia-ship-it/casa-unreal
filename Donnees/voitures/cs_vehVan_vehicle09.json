@@ -1,0 +1,90 @@
+{
+ "nom": "cs_vehVan_vehicle09",
+ "titre": "Utilitaire City Sample 09",
+ "caisse": "/Game/Casa/Voitures/cs_vehVan_vehicle09/SK_cs_vehVan_vehicle09.SK_cs_vehVan_vehicle09",
+ "physique": "/Game/Casa/Voitures/cs_vehVan_vehicle09/PA_cs_vehVan_vehicle09.PA_cs_vehVan_vehicle09",
+ "roue": "/Game/Casa/Voitures/cs_vehVan_vehicle09/SM_cs_vehVan_vehicle09_wheel_fl.SM_cs_vehVan_vehicle09_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/cs_vehVan_vehicle09/SM_cs_vehVan_vehicle09_wheel_fl.SM_cs_vehVan_vehicle09_wheel_fl",
+  "/Game/Casa/Voitures/cs_vehVan_vehicle09/SM_cs_vehVan_vehicle09_wheel_fr.SM_cs_vehVan_vehicle09_wheel_fr",
+  "/Game/Casa/Voitures/cs_vehVan_vehicle09/SM_cs_vehVan_vehicle09_wheel_rl.SM_cs_vehVan_vehicle09_wheel_rl",
+  "/Game/Casa/Voitures/cs_vehVan_vehicle09/SM_cs_vehVan_vehicle09_wheel_rr.SM_cs_vehVan_vehicle09_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/cs_vehVan_vehicle09/SM_cs_vehVan_vehicle09_porte.SM_cs_vehVan_vehicle09_porte",
+ "charniere": [
+  254.83,
+  -109.41,
+  136.91
+ ],
+ "rayon_roue": 37.4,
+ "rayons_roues": [
+  37.4,
+  37.44,
+  37.41,
+  37.51
+ ],
+ "roues": [
+  [
+   232.21,
+   -95.94,
+   37.73
+  ],
+  [
+   232.19,
+   95.9,
+   37.69
+  ],
+  [
+   -138.29,
+   -96.01,
+   37.72
+  ],
+  [
+   -138.36,
+   95.97,
+   37.62
+  ]
+ ],
+ "W": 1.265,
+ "L": 3.195,
+ "toit": 1.85,
+ "cx": 0.001,
+ "sol": 0.001,
+ "siege": [
+  162.2,
+  -54.4,
+  95.1
+ ],
+ "feux_arriere": [
+  [
+   -317.4,
+   -84.75,
+   124.05
+  ],
+  [
+   -317.4,
+   84.75,
+   124.05
+  ]
+ ],
+ "bras_camera": 822,
+ "masse": 2400,
+ "couple": 380,
+ "regime_max": 5000,
+ "ralenti": 750,
+ "montee": 4300,
+ "descente": 1900,
+ "rapports": [
+  4.0,
+  2.3,
+  1.5,
+  1.0,
+  0.8
+ ],
+ "pont": 4.1,
+ "traction": "propulsion",
+ "vmax": 150,
+ "son": "diesel",
+ "contact": "MiniVan",
+ "volume_moteur": 1.0
+}

@@ -1,0 +1,91 @@
+{
+ "nom": "ford_fusion",
+ "titre": "Ford Fusion",
+ "caisse": "/Game/Casa/Voitures/ford_fusion/SK_ford_fusion.SK_ford_fusion",
+ "physique": "/Game/Casa/Voitures/ford_fusion/PA_ford_fusion.PA_ford_fusion",
+ "roue": "/Game/Casa/Voitures/ford_fusion/SM_ford_fusion_wheel_fl.SM_ford_fusion_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/ford_fusion/SM_ford_fusion_wheel_fl.SM_ford_fusion_wheel_fl",
+  "/Game/Casa/Voitures/ford_fusion/SM_ford_fusion_wheel_fr.SM_ford_fusion_wheel_fr",
+  "/Game/Casa/Voitures/ford_fusion/SM_ford_fusion_wheel_rl.SM_ford_fusion_wheel_rl",
+  "/Game/Casa/Voitures/ford_fusion/SM_ford_fusion_wheel_rr.SM_ford_fusion_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/ford_fusion/SM_ford_fusion_porte.SM_ford_fusion_porte",
+ "charniere": [
+  70.35,
+  -94.69,
+  78.38
+ ],
+ "rayon_roue": 33.0,
+ "rayons_roues": [
+  33.03,
+  33.03,
+  33.03,
+  33.03
+ ],
+ "roues": [
+  [
+   141.34,
+   -80.0,
+   33.03
+  ],
+  [
+   141.34,
+   80.0,
+   33.03
+  ],
+  [
+   -131.32,
+   -80.0,
+   33.03
+  ],
+  [
+   -131.32,
+   80.0,
+   33.03
+  ]
+ ],
+ "W": 1.018,
+ "L": 2.426,
+ "toit": 1.668,
+ "cx": 0.0,
+ "sol": 0.0,
+ "siege": [
+  -38.52,
+  -43.77,
+  45.0
+ ],
+ "feux_arriere": [
+  [
+   -240.6,
+   -68.21,
+   111.76
+  ],
+  [
+   -240.6,
+   68.21,
+   111.76
+  ]
+ ],
+ "bras_camera": 625,
+ "masse": 1550,
+ "couple": 250,
+ "regime_max": 6000,
+ "ralenti": 750,
+ "montee": 5200,
+ "descente": 2200,
+ "rapports": [
+  4.58,
+  2.96,
+  1.91,
+  1.45,
+  1.0,
+  0.75
+ ],
+ "pont": 3.07,
+ "traction": "traction",
+ "vmax": 200,
+ "son": "essence",
+ "contact": "Sedan",
+ "volume_moteur": 1.0
+}

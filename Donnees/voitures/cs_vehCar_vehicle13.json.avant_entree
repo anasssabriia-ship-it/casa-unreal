@@ -1,0 +1,90 @@
+{
+ "nom": "cs_vehCar_vehicle13",
+ "titre": "Voiture City Sample 13",
+ "caisse": "/Game/Casa/Voitures/cs_vehCar_vehicle13/SK_cs_vehCar_vehicle13.SK_cs_vehCar_vehicle13",
+ "physique": "/Game/Casa/Voitures/cs_vehCar_vehicle13/PA_cs_vehCar_vehicle13.PA_cs_vehCar_vehicle13",
+ "roue": "/Game/Casa/Voitures/cs_vehCar_vehicle13/SM_cs_vehCar_vehicle13_wheel_fl.SM_cs_vehCar_vehicle13_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/cs_vehCar_vehicle13/SM_cs_vehCar_vehicle13_wheel_fl.SM_cs_vehCar_vehicle13_wheel_fl",
+  "/Game/Casa/Voitures/cs_vehCar_vehicle13/SM_cs_vehCar_vehicle13_wheel_fr.SM_cs_vehCar_vehicle13_wheel_fr",
+  "/Game/Casa/Voitures/cs_vehCar_vehicle13/SM_cs_vehCar_vehicle13_wheel_rl.SM_cs_vehCar_vehicle13_wheel_rl",
+  "/Game/Casa/Voitures/cs_vehCar_vehicle13/SM_cs_vehCar_vehicle13_wheel_rr.SM_cs_vehCar_vehicle13_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/cs_vehCar_vehicle13/SM_cs_vehCar_vehicle13_porte.SM_cs_vehCar_vehicle13_porte",
+ "charniere": [
+  71.64,
+  -102.28,
+  85.24
+ ],
+ "rayon_roue": 35.2,
+ "rayons_roues": [
+  35.27,
+  35.24,
+  35.24,
+  35.27
+ ],
+ "roues": [
+  [
+   151.96,
+   -77.77,
+   33.56
+  ],
+  [
+   152.13,
+   77.64,
+   33.58
+  ],
+  [
+   -145.46,
+   -84.31,
+   33.58
+  ],
+  [
+   -145.28,
+   84.17,
+   33.56
+  ]
+ ],
+ "W": 1.1,
+ "L": 2.763,
+ "toit": 1.85,
+ "cx": -0.085,
+ "sol": -0.017,
+ "siege": [
+  -53.77,
+  -47.3,
+  43.3
+ ],
+ "feux_arriere": [
+  [
+   -282.8,
+   -73.7,
+   122.25
+  ],
+  [
+   -282.8,
+   73.7,
+   122.25
+  ]
+ ],
+ "bras_camera": 711,
+ "masse": 1500,
+ "couple": 300,
+ "regime_max": 6000,
+ "ralenti": 750,
+ "montee": 5200,
+ "descente": 2200,
+ "rapports": [
+  3.5,
+  2.1,
+  1.4,
+  1.0,
+  0.8
+ ],
+ "pont": 3.7,
+ "traction": "propulsion",
+ "vmax": 190,
+ "son": "essence",
+ "contact": "Sedan",
+ "volume_moteur": 1.0
+}

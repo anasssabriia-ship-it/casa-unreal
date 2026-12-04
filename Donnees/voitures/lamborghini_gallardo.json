@@ -1,0 +1,167 @@
+{
+ "nom": "lamborghini_gallardo",
+ "titre": "Lamborghini Gallardo",
+ "caisse": "/Game/Casa/Voitures/lamborghini_gallardo/SK_lamborghini_gallardo.SK_lamborghini_gallardo",
+ "physique": "/Game/Casa/Voitures/lamborghini_gallardo/PA_lamborghini_gallardo.PA_lamborghini_gallardo",
+ "roue": "/Game/Casa/Voitures/lamborghini_gallardo/SM_lamborghini_gallardo_wheel_fl.SM_lamborghini_gallardo_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/lamborghini_gallardo/SM_lamborghini_gallardo_wheel_fl.SM_lamborghini_gallardo_wheel_fl",
+  "/Game/Casa/Voitures/lamborghini_gallardo/SM_lamborghini_gallardo_wheel_fr.SM_lamborghini_gallardo_wheel_fr",
+  "/Game/Casa/Voitures/lamborghini_gallardo/SM_lamborghini_gallardo_wheel_rl.SM_lamborghini_gallardo_wheel_rl",
+  "/Game/Casa/Voitures/lamborghini_gallardo/SM_lamborghini_gallardo_wheel_rr.SM_lamborghini_gallardo_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/lamborghini_gallardo/SM_lamborghini_gallardo_porte.SM_lamborghini_gallardo_porte",
+ "charniere": [
+  87.99,
+  -106.8,
+  57.62
+ ],
+ "rayon_roue": 32.8,
+ "rayons_roues": [
+  32.76,
+  32.76,
+  32.76,
+  32.76
+ ],
+ "roues": [
+  [
+   126.03,
+   -79.4,
+   32.29
+  ],
+  [
+   126.03,
+   79.4,
+   32.29
+  ],
+  [
+   -125.63,
+   -76.56,
+   32.29
+  ],
+  [
+   -125.63,
+   76.56,
+   32.29
+  ]
+ ],
+ "W": 1.069,
+ "L": 2.177,
+ "toit": 1.158,
+ "cx": 0.156,
+ "sol": -0.002,
+ "siege": [
+  -35.52,
+  -45.97,
+  18.8
+ ],
+ "feux_arriere": [
+  [
+   -200.1,
+   -71.62,
+   77.39
+  ],
+  [
+   -200.1,
+   71.62,
+   77.39
+  ]
+ ],
+ "bras_camera": 560,
+ "masse": 1430,
+ "couple": 540,
+ "regime_max": 8500,
+ "ralenti": 950,
+ "montee": 7800,
+ "descente": 3800,
+ "rapports": [
+  3.13,
+  2.12,
+  1.55,
+  1.19,
+  0.97,
+  0.79
+ ],
+ "pont": 4.09,
+ "traction": "integrale",
+ "vmax": 300,
+ "son": "sport",
+ "contact": "SportsCar",
+ "volume_moteur": 1.0,
+ "couleurs": [
+  [
+   0.8,
+   0.55,
+   0.0
+  ],
+  [
+   0.8,
+   0.2,
+   0.0
+  ],
+  [
+   0.75,
+   0.75,
+   0.74
+  ],
+  [
+   0.015,
+   0.015,
+   0.017
+  ],
+  [
+   0.2,
+   0.5,
+   0.0
+  ]
+ ],
+ "inclinaison_siege": 12,
+ "ik_correction_entree_exterieure": [
+  20,
+  -5,
+  0
+ ],
+ "ik_correction_entree_interieure": [
+  20,
+  -10,
+  0
+ ],
+ "courbe_couple": [
+  [
+   0,
+   0.15
+  ],
+  [
+   950,
+   0.35
+  ],
+  [
+   2000,
+   0.55
+  ],
+  [
+   3500,
+   0.75
+  ],
+  [
+   5000,
+   0.94
+  ],
+  [
+   6500,
+   1
+  ],
+  [
+   7800,
+   0.84
+  ],
+  [
+   8500,
+   0.65
+  ]
+ ],
+ "asset_courbe_couple": "/Game/Casa/Voitures/Courbes/C_Couple_lamborghini_gallardo.C_Couple_lamborghini_gallardo",
+ "rapport_arriere": 2.86,
+ "temps_passage": 0.4,
+ "rendement_boite": 0.88
+}

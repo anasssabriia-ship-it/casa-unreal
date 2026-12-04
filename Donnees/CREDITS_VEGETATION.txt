@@ -1,0 +1,9 @@
+Vegetation Fab - 20 novembre 2026
+
+Realistic Palm Model - NextSpring
+https://www.fab.com/listings/4320bd1a-a437-421f-a9ee-0f91bd55fe2b
+Licence CC-BY : https://creativecommons.org/licenses/by/4.0/
+Modifications : extraction des feuilles uniquement, simplification, atlas 2K, adaptation aux couronnes existantes. Troncs du jeu conserves.
+
+Quixel - European Black Alder, English Ivy, Wild Grass, Spineless Yucca et surface Wild Grass. Assets acquis gratuitement sur Fab sous la licence presentee lors de leur acquisition. Modifications : LOD, ajustement aux dimensions existantes, materiaux simplifies, textures 2K.
+Aucun achat effectue.

@@ -1,0 +1,145 @@
+{
+ "nom": "grand_taxi",
+ "titre": "Grand taxi (Dacia Lodgy)",
+ "caisse": "/Game/Casa/Voitures/grand_taxi/SK_grand_taxi.SK_grand_taxi",
+ "physique": "/Game/Casa/Voitures/grand_taxi/PA_grand_taxi.PA_grand_taxi",
+ "roue": "/Game/Casa/Voitures/grand_taxi/SM_grand_taxi_wheel_fl.SM_grand_taxi_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/grand_taxi/SM_grand_taxi_wheel_fl.SM_grand_taxi_wheel_fl",
+  "/Game/Casa/Voitures/grand_taxi/SM_grand_taxi_wheel_fr.SM_grand_taxi_wheel_fr",
+  "/Game/Casa/Voitures/grand_taxi/SM_grand_taxi_wheel_rl.SM_grand_taxi_wheel_rl",
+  "/Game/Casa/Voitures/grand_taxi/SM_grand_taxi_wheel_rr.SM_grand_taxi_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/grand_taxi/SM_grand_taxi_porte.SM_grand_taxi_porte",
+ "charniere": [
+  104.93,
+  -91.96,
+  82.73
+ ],
+ "rayon_roue": 32.0,
+ "rayons_roues": [
+  31.99,
+  31.99,
+  31.99,
+  31.99
+ ],
+ "roues": [
+  [
+   144.33,
+   -71.12,
+   30.22
+  ],
+  [
+   144.13,
+   71.54,
+   30.19
+  ],
+  [
+   -141.19,
+   -71.35,
+   30.32
+  ],
+  [
+   -141.35,
+   71.77,
+   30.28
+  ]
+ ],
+ "W": 0.94,
+ "L": 2.249,
+ "toit": 1.66,
+ "cx": 0.001,
+ "sol": 0.0,
+ "siege": [
+  7.12,
+  -40.42,
+  50.0
+ ],
+ "feux_arriere": [
+  [
+   -222.8,
+   -62.98,
+   111.22
+  ],
+  [
+   -222.8,
+   62.98,
+   111.22
+  ]
+ ],
+ "bras_camera": 579,
+ "masse": 1300,
+ "couple": 240,
+ "regime_max": 4500,
+ "ralenti": 800,
+ "montee": 4000,
+ "descente": 1500,
+ "rapports": [
+  3.73,
+  1.96,
+  1.23,
+  0.9,
+  0.74,
+  0.62
+ ],
+ "pont": 4.12,
+ "traction": "traction",
+ "vmax": 175,
+ "son": "diesel",
+ "contact": "MiniVan",
+ "volume_moteur": 1.0,
+ "couleurs": [
+  [
+   0.75,
+   0.75,
+   0.74
+  ]
+ ],
+ "ik_correction_entree_interieure": [
+  5,
+  -3,
+  0
+ ],
+ "courbe_couple": [
+  [
+   0,
+   0.15
+  ],
+  [
+   800,
+   0.35
+  ],
+  [
+   1200,
+   0.65
+  ],
+  [
+   1750,
+   0.95
+  ],
+  [
+   2200,
+   1
+  ],
+  [
+   2800,
+   0.98
+  ],
+  [
+   3500,
+   0.9
+  ],
+  [
+   4000,
+   0.8
+  ],
+  [
+   4500,
+   0.65
+  ]
+ ],
+ "asset_courbe_couple": "/Game/Casa/Voitures/Courbes/C_Couple_grand_taxi.C_Couple_grand_taxi",
+ "rapport_arriere": 2.86,
+ "temps_passage": 0.4,
+ "rendement_boite": 0.88
+}

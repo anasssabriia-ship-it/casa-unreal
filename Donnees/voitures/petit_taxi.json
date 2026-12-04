@@ -1,0 +1,144 @@
+{
+ "nom": "petit_taxi",
+ "titre": "Petit taxi (Dacia Logan)",
+ "caisse": "/Game/Casa/Voitures/petit_taxi/SK_petit_taxi.SK_petit_taxi",
+ "physique": "/Game/Casa/Voitures/petit_taxi/PA_petit_taxi.PA_petit_taxi",
+ "roue": "/Game/Casa/Voitures/petit_taxi/SM_petit_taxi_wheel_fl.SM_petit_taxi_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/petit_taxi/SM_petit_taxi_wheel_fl.SM_petit_taxi_wheel_fl",
+  "/Game/Casa/Voitures/petit_taxi/SM_petit_taxi_wheel_fr.SM_petit_taxi_wheel_fr",
+  "/Game/Casa/Voitures/petit_taxi/SM_petit_taxi_wheel_rl.SM_petit_taxi_wheel_rl",
+  "/Game/Casa/Voitures/petit_taxi/SM_petit_taxi_wheel_rr.SM_petit_taxi_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/petit_taxi/SM_petit_taxi_porte.SM_petit_taxi_porte",
+ "charniere": [
+  95.73,
+  -97.52,
+  81.59
+ ],
+ "rayon_roue": 31.3,
+ "rayons_roues": [
+  31.27,
+  31.27,
+  31.27,
+  31.27
+ ],
+ "roues": [
+  [
+   134.76,
+   -75.23,
+   31.27
+  ],
+  [
+   134.49,
+   74.73,
+   31.27
+  ],
+  [
+   -129.08,
+   -74.79,
+   31.27
+  ],
+  [
+   -129.41,
+   74.28,
+   31.27
+  ]
+ ],
+ "W": 0.996,
+ "L": 2.144,
+ "toit": 1.5,
+ "cx": -0.001,
+ "sol": 0.0,
+ "siege": [
+  -18.35,
+  -42.83,
+  45.0
+ ],
+ "feux_arriere": [
+  [
+   -212.5,
+   -66.73,
+   100.5
+  ],
+  [
+   -212.5,
+   66.73,
+   100.5
+  ]
+ ],
+ "bras_camera": 552,
+ "masse": 1100,
+ "couple": 200,
+ "regime_max": 4500,
+ "ralenti": 800,
+ "montee": 4000,
+ "descente": 1500,
+ "rapports": [
+  3.73,
+  2.05,
+  1.32,
+  0.97,
+  0.76
+ ],
+ "pont": 4.12,
+ "traction": "traction",
+ "vmax": 165,
+ "son": "diesel",
+ "contact": "Sedan",
+ "volume_moteur": 1.0,
+ "couleurs": [
+  [
+   0.42,
+   0.008,
+   0.009
+  ]
+ ],
+ "ik_correction_entree_interieure": [
+  5,
+  -3,
+  0
+ ],
+ "courbe_couple": [
+  [
+   0,
+   0.15
+  ],
+  [
+   800,
+   0.35
+  ],
+  [
+   1200,
+   0.65
+  ],
+  [
+   1800,
+   0.95
+  ],
+  [
+   2200,
+   1
+  ],
+  [
+   2800,
+   0.98
+  ],
+  [
+   3500,
+   0.9
+  ],
+  [
+   4000,
+   0.8
+  ],
+  [
+   4500,
+   0.65
+  ]
+ ],
+ "asset_courbe_couple": "/Game/Casa/Voitures/Courbes/C_Couple_petit_taxi.C_Couple_petit_taxi",
+ "rapport_arriere": 2.86,
+ "temps_passage": 0.4,
+ "rendement_boite": 0.88
+}

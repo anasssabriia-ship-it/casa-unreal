@@ -1,0 +1,159 @@
+{
+ "nom": "s600",
+ "titre": "Mercedes S600",
+ "caisse": "/Game/Casa/Voitures/S600/SK_S600.SK_S600",
+ "physique": "/Game/Casa/Voitures/S600/PA_S600.PA_S600",
+ "roue": "/Game/Casa/Voitures/S600/SM_S600_wheel_fl.SM_S600_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/S600/SM_S600_wheel_fl.SM_S600_wheel_fl",
+  "/Game/Casa/Voitures/S600/SM_S600_wheel_fr.SM_S600_wheel_fr",
+  "/Game/Casa/Voitures/S600/SM_S600_wheel_rl.SM_S600_wheel_rl",
+  "/Game/Casa/Voitures/S600/SM_S600_wheel_rr.SM_S600_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/S600/SM_S600_porte.SM_S600_porte",
+ "charniere": [
+  87.31,
+  -90.68,
+  56.27
+ ],
+ "rayon_roue": 34.1,
+ "rayons_roues": [
+  34.05,
+  34.05,
+  34.05,
+  34.05
+ ],
+ "roues": [
+  [
+   149.98,
+   -76.53,
+   13.0
+  ],
+  [
+   150.01,
+   76.47,
+   13.0
+  ],
+  [
+   -155.06,
+   -76.47,
+   12.99
+  ],
+  [
+   -154.96,
+   76.41,
+   13.01
+  ]
+ ],
+ "W": 1.047,
+ "L": 2.525,
+ "toit": 1.51,
+ "cx": -0.164,
+ "sol": -0.21,
+ "siege": [
+  -36.6,
+  -45.0,
+  29.0
+ ],
+ "feux_arriere": [
+  [
+   -266.9,
+   -70.15,
+   80.17
+  ],
+  [
+   -266.9,
+   70.15,
+   80.17
+  ]
+ ],
+ "bras_camera": 650,
+ "masse": 1830,
+ "couple": 420,
+ "regime_max": 5200,
+ "ralenti": 700,
+ "montee": 3800,
+ "descente": 1700,
+ "rapports": [
+  3.87,
+  2.25,
+  1.44,
+  1.0,
+  0.82
+ ],
+ "pont": 3.27,
+ "traction": "propulsion",
+ "vmax": 150,
+ "son": "essence",
+ "contact": "Sedan",
+ "volume_moteur": 1.0,
+ "couleurs": [
+  [
+   0.015,
+   0.015,
+   0.017
+  ],
+  [
+   0.42,
+   0.43,
+   0.45
+  ],
+  [
+   0.015,
+   0.03,
+   0.09
+  ],
+  [
+   0.12,
+   0.12,
+   0.13
+  ]
+ ],
+ "ik_correction_entree_interieure": [
+  30,
+  -12,
+  0
+ ],
+ "courbe_couple": [
+  [
+   0,
+   0.15
+  ],
+  [
+   700,
+   0.35
+  ],
+  [
+   1000,
+   0.5
+  ],
+  [
+   2000,
+   0.8
+  ],
+  [
+   3000,
+   0.95
+  ],
+  [
+   3500,
+   1
+  ],
+  [
+   4200,
+   0.85
+  ],
+  [
+   5000,
+   0.5
+  ],
+  [
+   5200,
+   0.4
+  ]
+ ],
+ "asset_courbe_couple": "/Game/Casa/Voitures/Courbes/C_Couple_s600.C_Couple_s600",
+ "rapport_arriere": 2.86,
+ "temps_passage": 0.4,
+ "rendement_boite": 0.88
+}

@@ -1,0 +1,150 @@
+{
+ "nom": "mercedes_190e_evo2",
+ "titre": "Mercedes-Benz 190E 2.5-16 Evo II",
+ "caisse": "/Game/Casa/Voitures/mercedes_190e_evo2/SK_mercedes_190e_evo2.SK_mercedes_190e_evo2",
+ "physique": "/Game/Casa/Voitures/mercedes_190e_evo2/PA_mercedes_190e_evo2.PA_mercedes_190e_evo2",
+ "roue": "/Game/Casa/Voitures/mercedes_190e_evo2/SM_mercedes_190e_evo2_wheel_fl.SM_mercedes_190e_evo2_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/mercedes_190e_evo2/SM_mercedes_190e_evo2_wheel_fl.SM_mercedes_190e_evo2_wheel_fl",
+  "/Game/Casa/Voitures/mercedes_190e_evo2/SM_mercedes_190e_evo2_wheel_fr.SM_mercedes_190e_evo2_wheel_fr",
+  "/Game/Casa/Voitures/mercedes_190e_evo2/SM_mercedes_190e_evo2_wheel_rl.SM_mercedes_190e_evo2_wheel_rl",
+  "/Game/Casa/Voitures/mercedes_190e_evo2/SM_mercedes_190e_evo2_wheel_rr.SM_mercedes_190e_evo2_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/mercedes_190e_evo2/SM_mercedes_190e_evo2_porte.SM_mercedes_190e_evo2_porte",
+ "charniere": [
+  47.83,
+  -82.9,
+  64.32
+ ],
+ "rayon_roue": 29.5,
+ "rayons_roues": [
+  29.48,
+  29.48,
+  29.48,
+  29.48
+ ],
+ "roues": [
+  [
+   125.75,
+   -68.21,
+   29.48
+  ],
+  [
+   125.75,
+   68.21,
+   29.48
+  ],
+  [
+   -125.75,
+   -68.21,
+   29.48
+  ],
+  [
+   -125.75,
+   68.21,
+   29.48
+  ]
+ ],
+ "W": 0.891,
+ "L": 2.092,
+ "toit": 1.369,
+ "cx": -0.128,
+ "sol": 0.0,
+ "siege": [
+  -44.65,
+  -38.31,
+  45.0
+ ],
+ "feux_arriere": [
+  [
+   -220.0,
+   -59.7,
+   91.72
+  ],
+  [
+   -220.0,
+   59.7,
+   91.72
+  ]
+ ],
+ "bras_camera": 539,
+ "masse": 1340,
+ "couple": 245,
+ "regime_max": 7200,
+ "ralenti": 900,
+ "montee": 6500,
+ "descente": 2500,
+ "rapports": [
+  3.4,
+  2.19,
+  1.42,
+  1.0,
+  0.83
+ ],
+ "pont": 3.46,
+ "traction": "propulsion",
+ "vmax": 250,
+ "son": "essence",
+ "contact": "Sedan",
+ "volume_moteur": 1.0,
+ "couleurs": [
+  [
+   0.02,
+   0.02,
+   0.02
+  ],
+  [
+   0.55,
+   0.56,
+   0.58
+  ],
+  [
+   0.05,
+   0.05,
+   0.18
+  ],
+  [
+   0.35,
+   0.01,
+   0.01
+  ]
+ ],
+ "courbe_couple": [
+  [
+   0,
+   0.15
+  ],
+  [
+   900,
+   0.35
+  ],
+  [
+   2000,
+   0.55
+  ],
+  [
+   3500,
+   0.75
+  ],
+  [
+   5000,
+   0.9
+  ],
+  [
+   5750,
+   1.0
+  ],
+  [
+   6500,
+   0.92
+  ],
+  [
+   7200,
+   0.75
+  ]
+ ],
+ "asset_courbe_couple": "/Game/Casa/Voitures/Courbes/C_Couple_mercedes_190e_evo2.C_Couple_mercedes_190e_evo2",
+ "rapport_arriere": 3.44,
+ "temps_passage": 0.35,
+ "rendement_boite": 0.88
+}

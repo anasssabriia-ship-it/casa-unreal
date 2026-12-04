@@ -1,0 +1,144 @@
+{
+ "nom": "bmw_m5_f90",
+ "titre": "BMW M5 (F90) 2018",
+ "caisse": "/Game/Casa/Voitures/bmw_m5_f90/_caisse/bmw_m5_f90.bmw_m5_f90",
+ "physique": "/Game/Casa/Voitures/bmw_m5_f90/PA_bmw_m5_f90.PA_bmw_m5_f90",
+ "roue": "/Game/Casa/Voitures/bmw_m5_f90/SM_bmw_m5_f90_wheel_fl.SM_bmw_m5_f90_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/bmw_m5_f90/SM_bmw_m5_f90_wheel_fl.SM_bmw_m5_f90_wheel_fl",
+  "/Game/Casa/Voitures/bmw_m5_f90/SM_bmw_m5_f90_wheel_fr.SM_bmw_m5_f90_wheel_fr",
+  "/Game/Casa/Voitures/bmw_m5_f90/SM_bmw_m5_f90_wheel_rl.SM_bmw_m5_f90_wheel_rl",
+  "/Game/Casa/Voitures/bmw_m5_f90/SM_bmw_m5_f90_wheel_rr.SM_bmw_m5_f90_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/bmw_m5_f90/SM_bmw_m5_f90_porte.SM_bmw_m5_f90_porte",
+ "charniere": [
+  80.06,
+  -99.42,
+  70.14
+ ],
+ "rayon_roue": 34.2,
+ "rayons_roues": [
+  34.19,
+  34.19,
+  34.19,
+  34.19
+ ],
+ "roues": [
+  [
+   149.1,
+   -81.34,
+   34.19
+  ],
+  [
+   149.1,
+   81.34,
+   34.19
+  ],
+  [
+   -149.1,
+   -81.34,
+   34.19
+  ],
+  [
+   -149.1,
+   81.34,
+   34.19
+  ]
+ ],
+ "W": 1.069,
+ "L": 2.489,
+ "toit": 1.492,
+ "cx": -0.12,
+ "sol": 0.0,
+ "siege": [
+  -8.0,
+  -45.97,
+  55.0
+ ],
+ "feux_arriere": [
+  [
+   -258.9,
+   -71.62,
+   99.96
+  ],
+  [
+   -258.9,
+   71.62,
+   99.96
+  ]
+ ],
+ "bras_camera": 641,
+ "masse": 1855,
+ "couple": 750,
+ "regime_max": 7200,
+ "ralenti": 750,
+ "montee": 6500,
+ "descente": 3000,
+ "rapports": [
+  5.0,
+  3.2,
+  2.14,
+  1.72,
+  1.31,
+  1.0,
+  0.82,
+  0.64
+ ],
+ "pont": 3.15,
+ "traction": "integrale",
+ "vmax": 250,
+ "son": "sport",
+ "contact": "Sedan",
+ "volume_moteur": 1.15,
+ "couleurs": [
+  [
+   0.02,
+   0.03,
+   0.06
+  ],
+  [
+   0.3,
+   0.31,
+   0.32
+  ],
+  [
+   0.55,
+   0.56,
+   0.58
+  ],
+  [
+   0.01,
+   0.01,
+   0.01
+  ]
+ ],
+ "courbe_couple": [
+  [
+   0,
+   0.3
+  ],
+  [
+   750,
+   0.5
+  ],
+  [
+   1800,
+   1.0
+  ],
+  [
+   5600,
+   1.0
+  ],
+  [
+   6200,
+   0.93
+  ],
+  [
+   7200,
+   0.78
+  ]
+ ],
+ "rapport_arriere": 3.71,
+ "temps_passage": 0.15,
+ "rendement_boite": 0.9
+}

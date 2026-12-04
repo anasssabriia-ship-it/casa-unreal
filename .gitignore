@@ -1,0 +1,17 @@
+# (2026-12-04) dépôt casa-unreal : seulement ce qui ne se régénère pas
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+.vs/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+# sauvegardes locales des données (gardées sur le disque / D:)
+Donnees/*.bak*
+Donnees/*.avant*
+*.tmp

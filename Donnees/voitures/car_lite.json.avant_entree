@@ -1,0 +1,90 @@
+{
+ "nom": "car_lite",
+ "titre": "Berline de Casablanca",
+ "caisse": "/Game/Casa/Voitures/car_lite/SK_car_lite.SK_car_lite",
+ "physique": "/Game/Casa/Voitures/car_lite/PA_car_lite.PA_car_lite",
+ "roue": "/Game/Casa/Voitures/car_lite/SM_car_lite_wheel_fl.SM_car_lite_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/car_lite/SM_car_lite_wheel_fl.SM_car_lite_wheel_fl",
+  "/Game/Casa/Voitures/car_lite/SM_car_lite_wheel_fr.SM_car_lite_wheel_fr",
+  "/Game/Casa/Voitures/car_lite/SM_car_lite_wheel_rl.SM_car_lite_wheel_rl",
+  "/Game/Casa/Voitures/car_lite/SM_car_lite_wheel_rr.SM_car_lite_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/car_lite/SM_car_lite_porte.SM_car_lite_porte",
+ "charniere": [
+  61.09,
+  -82.11,
+  44.49
+ ],
+ "rayon_roue": 27.9,
+ "rayons_roues": [
+  27.87,
+  27.87,
+  27.87,
+  27.87
+ ],
+ "roues": [
+  [
+   134.29,
+   -67.87,
+   13.76
+  ],
+  [
+   134.28,
+   67.89,
+   13.76
+  ],
+  [
+   -110.44,
+   -67.34,
+   13.76
+  ],
+  [
+   -110.44,
+   67.35,
+   13.76
+  ]
+ ],
+ "W": 0.883,
+ "L": 2.109,
+ "toit": 1.247,
+ "cx": -0.001,
+ "sol": -0.141,
+ "siege": [
+  -32.27,
+  -37.97,
+  30.9
+ ],
+ "feux_arriere": [
+  [
+   -209.0,
+   -59.16,
+   69.45
+  ],
+  [
+   -209.0,
+   59.16,
+   69.45
+  ]
+ ],
+ "bras_camera": 543,
+ "masse": 1300,
+ "couple": 180,
+ "regime_max": 6000,
+ "ralenti": 800,
+ "montee": 5200,
+ "descente": 2200,
+ "rapports": [
+  3.5,
+  2.0,
+  1.35,
+  1.0,
+  0.8
+ ],
+ "pont": 4.1,
+ "traction": "traction",
+ "vmax": 180,
+ "son": "essence",
+ "contact": "Sedan",
+ "volume_moteur": 1.0
+}

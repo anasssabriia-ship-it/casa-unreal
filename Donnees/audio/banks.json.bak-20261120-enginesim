@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "sample_rate": 48000,
+  "models": {
+    "s600": {
+      "electric": false,
+      "idle_rpm": 700,
+      "max_rpm": 5200,
+      "startup_delay": 0.9,
+      "loops": [
+        {
+          "rpm": 700,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_charge_700.S_s600_charge_700"
+        },
+        {
+          "rpm": 1200,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_charge_1200.S_s600_charge_1200"
+        },
+        {
+          "rpm": 1700,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_charge_1700.S_s600_charge_1700"
+        },
+        {
+          "rpm": 2200,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_charge_2200.S_s600_charge_2200"
+        },
+        {
+          "rpm": 2700,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_charge_2700.S_s600_charge_2700"
+        },
+        {
+          "rpm": 3200,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_charge_3200.S_s600_charge_3200"
+        },
+        {
+          "rpm": 3700,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_charge_3700.S_s600_charge_3700"
+        },
+        {
+          "rpm": 4200,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_charge_4200.S_s600_charge_4200"
+        },
+        {
+          "rpm": 4700,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_charge_4700.S_s600_charge_4700"
+        },
+        {
+          "rpm": 5200,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_charge_5200.S_s600_charge_5200"
+        },
+        {
+          "rpm": 700,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_roue_libre_700.S_s600_roue_libre_700"
+        },
+        {
+          "rpm": 1200,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_roue_libre_1200.S_s600_roue_libre_1200"
+        },
+        {
+          "rpm": 1700,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_roue_libre_1700.S_s600_roue_libre_1700"
+        },
+        {
+          "rpm": 2200,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_roue_libre_2200.S_s600_roue_libre_2200"
+        },
+        {
+          "rpm": 2700,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_roue_libre_2700.S_s600_roue_libre_2700"
+        },
+        {
+          "rpm": 3200,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_roue_libre_3200.S_s600_roue_libre_3200"
+        },
+        {
+          "rpm": 3700,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_roue_libre_3700.S_s600_roue_libre_3700"
+        },
+        {
+          "rpm": 4200,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_roue_libre_4200.S_s600_roue_libre_4200"
+        },
+        {
+          "rpm": 4700,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_roue_libre_4700.S_s600_roue_libre_4700"
+        },
+        {
+          "rpm": 5200,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_s600_roue_libre_5200.S_s600_roue_libre_5200"
+        }
+      ],
+      "contact_on": "/Game/Casa/Audio/Moteurs/S_s600_contact_on.S_s600_contact_on",
+      "contact_off": "/Game/Casa/Audio/Moteurs/S_s600_contact_off.S_s600_contact_off"
+    },
+    "ferrari_ff": {
+      "electric": false,
+      "idle_rpm": 900,
+      "max_rpm": 8000,
+      "startup_delay": 0.9,
+      "pitch_cents_per_rpm": 0.2,
+      "source": "markeasting/engine-audio 458",
+      "loops": [
+        {
+          "rpm": 5300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_gaz_bas.S_me_458_gaz_bas"
+        },
+        {
+          "rpm": 7700,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_gaz_haut.S_me_458_gaz_haut"
+        },
+        {
+          "rpm": 6900,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_leve_bas.S_me_458_leve_bas"
+        },
+        {
+          "rpm": 7900,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_leve_haut.S_me_458_leve_haut"
+        }
+      ],
+      "contact_on": "/Game/Casa/Audio/Moteurs/S_ferrari_ff_contact_on.S_ferrari_ff_contact_on",
+      "contact_off": "/Game/Casa/Audio/Moteurs/S_ferrari_ff_contact_off.S_ferrari_ff_contact_off"
+    },
+    "lamborghini_gallardo": {
+      "electric": false,
+      "idle_rpm": 950,
+      "max_rpm": 8500,
+      "startup_delay": 0.9,
+      "pitch_cents_per_rpm": 0.2,
+      "source": "markeasting/engine-audio 458",
+      "loops": [
+        {
+          "rpm": 5300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_gaz_bas.S_me_458_gaz_bas"
+        },
+        {
+          "rpm": 7700,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_gaz_haut.S_me_458_gaz_haut"
+        },
+        {
+          "rpm": 6900,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_leve_bas.S_me_458_leve_bas"
+        },
+        {
+          "rpm": 7900,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_leve_haut.S_me_458_leve_haut"
+        }
+      ],
+      "contact_on": "/Game/Casa/Audio/Moteurs/S_lamborghini_gallardo_contact_on.S_lamborghini_gallardo_contact_on",
+      "contact_off": "/Game/Casa/Audio/Moteurs/S_lamborghini_gallardo_contact_off.S_lamborghini_gallardo_contact_off"
+    },
+    "aventador": {
+      "electric": false,
+      "idle_rpm": 1000,
+      "max_rpm": 8500,
+      "startup_delay": 0.9,
+      "pitch_cents_per_rpm": 0.2,
+      "source": "markeasting/engine-audio 458",
+      "loops": [
+        {
+          "rpm": 5300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_gaz_bas.S_me_458_gaz_bas"
+        },
+        {
+          "rpm": 7700,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_gaz_haut.S_me_458_gaz_haut"
+        },
+        {
+          "rpm": 6900,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_leve_bas.S_me_458_leve_bas"
+        },
+        {
+          "rpm": 7900,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_458_leve_haut.S_me_458_leve_haut"
+        }
+      ],
+      "contact_on": "/Game/Casa/Audio/Moteurs/S_aventador_contact_on.S_aventador_contact_on",
+      "contact_off": "/Game/Casa/Audio/Moteurs/S_aventador_contact_off.S_aventador_contact_off"
+    },
+    "petit_taxi": {
+      "electric": false,
+      "idle_rpm": 800,
+      "max_rpm": 4500,
+      "startup_delay": 0.9,
+      "loops": [
+        {
+          "rpm": 800,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_charge_800.S_petit_taxi_charge_800"
+        },
+        {
+          "rpm": 1300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_charge_1300.S_petit_taxi_charge_1300"
+        },
+        {
+          "rpm": 1800,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_charge_1800.S_petit_taxi_charge_1800"
+        },
+        {
+          "rpm": 2300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_charge_2300.S_petit_taxi_charge_2300"
+        },
+        {
+          "rpm": 2800,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_charge_2800.S_petit_taxi_charge_2800"
+        },
+        {
+          "rpm": 3300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_charge_3300.S_petit_taxi_charge_3300"
+        },
+        {
+          "rpm": 3800,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_charge_3800.S_petit_taxi_charge_3800"
+        },
+        {
+          "rpm": 4300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_charge_4300.S_petit_taxi_charge_4300"
+        },
+        {
+          "rpm": 4500,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_charge_4500.S_petit_taxi_charge_4500"
+        },
+        {
+          "rpm": 800,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_roue_libre_800.S_petit_taxi_roue_libre_800"
+        },
+        {
+          "rpm": 1300,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_roue_libre_1300.S_petit_taxi_roue_libre_1300"
+        },
+        {
+          "rpm": 1800,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_roue_libre_1800.S_petit_taxi_roue_libre_1800"
+        },
+        {
+          "rpm": 2300,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_roue_libre_2300.S_petit_taxi_roue_libre_2300"
+        },
+        {
+          "rpm": 2800,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_roue_libre_2800.S_petit_taxi_roue_libre_2800"
+        },
+        {
+          "rpm": 3300,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_roue_libre_3300.S_petit_taxi_roue_libre_3300"
+        },
+        {
+          "rpm": 3800,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_roue_libre_3800.S_petit_taxi_roue_libre_3800"
+        },
+        {
+          "rpm": 4300,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_roue_libre_4300.S_petit_taxi_roue_libre_4300"
+        },
+        {
+          "rpm": 4500,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_petit_taxi_roue_libre_4500.S_petit_taxi_roue_libre_4500"
+        }
+      ],
+      "contact_on": "/Game/Casa/Audio/Moteurs/S_petit_taxi_contact_on.S_petit_taxi_contact_on",
+      "contact_off": "/Game/Casa/Audio/Moteurs/S_petit_taxi_contact_off.S_petit_taxi_contact_off"
+    },
+    "grand_taxi": {
+      "electric": false,
+      "idle_rpm": 800,
+      "max_rpm": 4500,
+      "startup_delay": 0.9,
+      "loops": [
+        {
+          "rpm": 800,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_charge_800.S_grand_taxi_charge_800"
+        },
+        {
+          "rpm": 1300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_charge_1300.S_grand_taxi_charge_1300"
+        },
+        {
+          "rpm": 1800,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_charge_1800.S_grand_taxi_charge_1800"
+        },
+        {
+          "rpm": 2300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_charge_2300.S_grand_taxi_charge_2300"
+        },
+        {
+          "rpm": 2800,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_charge_2800.S_grand_taxi_charge_2800"
+        },
+        {
+          "rpm": 3300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_charge_3300.S_grand_taxi_charge_3300"
+        },
+        {
+          "rpm": 3800,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_charge_3800.S_grand_taxi_charge_3800"
+        },
+        {
+          "rpm": 4300,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_charge_4300.S_grand_taxi_charge_4300"
+        },
+        {
+          "rpm": 4500,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_charge_4500.S_grand_taxi_charge_4500"
+        },
+        {
+          "rpm": 800,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_roue_libre_800.S_grand_taxi_roue_libre_800"
+        },
+        {
+          "rpm": 1300,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_roue_libre_1300.S_grand_taxi_roue_libre_1300"
+        },
+        {
+          "rpm": 1800,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_roue_libre_1800.S_grand_taxi_roue_libre_1800"
+        },
+        {
+          "rpm": 2300,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_roue_libre_2300.S_grand_taxi_roue_libre_2300"
+        },
+        {
+          "rpm": 2800,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_roue_libre_2800.S_grand_taxi_roue_libre_2800"
+        },
+        {
+          "rpm": 3300,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_roue_libre_3300.S_grand_taxi_roue_libre_3300"
+        },
+        {
+          "rpm": 3800,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_roue_libre_3800.S_grand_taxi_roue_libre_3800"
+        },
+        {
+          "rpm": 4300,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_roue_libre_4300.S_grand_taxi_roue_libre_4300"
+        },
+        {
+          "rpm": 4500,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_grand_taxi_roue_libre_4500.S_grand_taxi_roue_libre_4500"
+        }
+      ],
+      "contact_on": "/Game/Casa/Audio/Moteurs/S_grand_taxi_contact_on.S_grand_taxi_contact_on",
+      "contact_off": "/Game/Casa/Audio/Moteurs/S_grand_taxi_contact_off.S_grand_taxi_contact_off"
+    },
+    "tesla_model_s": {
+      "electric": true,
+      "idle_rpm": 0,
+      "max_rpm": 15000,
+      "startup_delay": 0.12,
+      "loops": [
+        {
+          "rpm": 500,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_charge_500.S_tesla_model_s_charge_500"
+        },
+        {
+          "rpm": 1500,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_charge_1500.S_tesla_model_s_charge_1500"
+        },
+        {
+          "rpm": 3000,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_charge_3000.S_tesla_model_s_charge_3000"
+        },
+        {
+          "rpm": 5000,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_charge_5000.S_tesla_model_s_charge_5000"
+        },
+        {
+          "rpm": 7500,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_charge_7500.S_tesla_model_s_charge_7500"
+        },
+        {
+          "rpm": 10000,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_charge_10000.S_tesla_model_s_charge_10000"
+        },
+        {
+          "rpm": 12500,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_charge_12500.S_tesla_model_s_charge_12500"
+        },
+        {
+          "rpm": 15000,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_charge_15000.S_tesla_model_s_charge_15000"
+        },
+        {
+          "rpm": 500,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_roue_libre_500.S_tesla_model_s_roue_libre_500"
+        },
+        {
+          "rpm": 1500,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_roue_libre_1500.S_tesla_model_s_roue_libre_1500"
+        },
+        {
+          "rpm": 3000,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_roue_libre_3000.S_tesla_model_s_roue_libre_3000"
+        },
+        {
+          "rpm": 5000,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_roue_libre_5000.S_tesla_model_s_roue_libre_5000"
+        },
+        {
+          "rpm": 7500,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_roue_libre_7500.S_tesla_model_s_roue_libre_7500"
+        },
+        {
+          "rpm": 10000,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_roue_libre_10000.S_tesla_model_s_roue_libre_10000"
+        },
+        {
+          "rpm": 12500,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_roue_libre_12500.S_tesla_model_s_roue_libre_12500"
+        },
+        {
+          "rpm": 15000,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_roue_libre_15000.S_tesla_model_s_roue_libre_15000"
+        }
+      ],
+      "contact_on": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_contact_on.S_tesla_model_s_contact_on",
+      "contact_off": "/Game/Casa/Audio/Moteurs/S_tesla_model_s_contact_off.S_tesla_model_s_contact_off"
+    },
+    "camaro_1970": {
+      "electric": false,
+      "idle_rpm": 750,
+      "max_rpm": 6600,
+      "startup_delay": 0.9,
+      "pitch_cents_per_rpm": 0.2,
+      "source": "markeasting/engine-audio procar",
+      "loops": [
+        {
+          "rpm": 3200,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_procar_gaz_bas.S_me_procar_gaz_bas"
+        },
+        {
+          "rpm": 8000,
+          "mode": "charge",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_procar_gaz_haut.S_me_procar_gaz_haut"
+        },
+        {
+          "rpm": 3400,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_procar_leve_bas.S_me_procar_leve_bas"
+        },
+        {
+          "rpm": 8430,
+          "mode": "roue_libre",
+          "asset": "/Game/Casa/Audio/Moteurs/S_me_procar_leve_haut.S_me_procar_leve_haut"
+        }
+      ],
+      "contact_on": "/Game/Casa/Audio/Moteurs/S_ferrari_ff_contact_on.S_ferrari_ff_contact_on",
+      "contact_off": "/Game/Casa/Audio/Moteurs/S_ferrari_ff_contact_off.S_ferrari_ff_contact_off"
+    }
+  }
+}

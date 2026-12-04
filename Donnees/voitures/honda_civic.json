@@ -1,0 +1,91 @@
+{
+ "nom": "honda_civic",
+ "titre": "Honda Civic",
+ "caisse": "/Game/Casa/Voitures/honda_civic/SK_honda_civic.SK_honda_civic",
+ "physique": "/Game/Casa/Voitures/honda_civic/PA_honda_civic.PA_honda_civic",
+ "roue": "/Game/Casa/Voitures/honda_civic/SM_honda_civic_wheel_fl.SM_honda_civic_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/honda_civic/SM_honda_civic_wheel_fl.SM_honda_civic_wheel_fl",
+  "/Game/Casa/Voitures/honda_civic/SM_honda_civic_wheel_fr.SM_honda_civic_wheel_fr",
+  "/Game/Casa/Voitures/honda_civic/SM_honda_civic_wheel_rl.SM_honda_civic_wheel_rl",
+  "/Game/Casa/Voitures/honda_civic/SM_honda_civic_wheel_rr.SM_honda_civic_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/honda_civic/SM_honda_civic_porte.SM_honda_civic_porte",
+ "charniere": [
+  82.75,
+  -93.02,
+  66.31
+ ],
+ "rayon_roue": 30.7,
+ "rayons_roues": [
+  30.7,
+  30.7,
+  30.7,
+  30.7
+ ],
+ "roues": [
+  [
+   134.05,
+   -75.0,
+   30.7
+  ],
+  [
+   134.05,
+   74.99,
+   30.7
+  ],
+  [
+   -127.85,
+   -75.0,
+   30.7
+  ],
+  [
+   -127.85,
+   74.99,
+   30.7
+  ]
+ ],
+ "W": 1.0,
+ "L": 2.236,
+ "toit": 1.411,
+ "cx": 0.0,
+ "sol": 0.0,
+ "siege": [
+  -15.23,
+  -43.0,
+  45.0
+ ],
+ "feux_arriere": [
+  [
+   -221.6,
+   -67.0,
+   94.54
+  ],
+  [
+   -221.6,
+   67.0,
+   94.54
+  ]
+ ],
+ "bras_camera": 576,
+ "masse": 1300,
+ "couple": 220,
+ "regime_max": 6800,
+ "ralenti": 800,
+ "montee": 6000,
+ "descente": 2600,
+ "rapports": [
+  3.64,
+  2.08,
+  1.36,
+  1.02,
+  0.81,
+  0.68
+ ],
+ "pont": 4.1,
+ "traction": "traction",
+ "vmax": 200,
+ "son": "essence",
+ "contact": "Hatchback",
+ "volume_moteur": 1.0
+}

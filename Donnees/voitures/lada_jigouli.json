@@ -1,0 +1,89 @@
+{
+ "nom": "lada_jigouli",
+ "titre": "Lada Jigouli",
+ "caisse": "/Game/Casa/Voitures/lada_jigouli/SK_lada_jigouli.SK_lada_jigouli",
+ "physique": "/Game/Casa/Voitures/lada_jigouli/PA_lada_jigouli.PA_lada_jigouli",
+ "roue": "/Game/Casa/Voitures/lada_jigouli/SM_lada_jigouli_wheel_fl.SM_lada_jigouli_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/lada_jigouli/SM_lada_jigouli_wheel_fl.SM_lada_jigouli_wheel_fl",
+  "/Game/Casa/Voitures/lada_jigouli/SM_lada_jigouli_wheel_fr.SM_lada_jigouli_wheel_fr",
+  "/Game/Casa/Voitures/lada_jigouli/SM_lada_jigouli_wheel_rl.SM_lada_jigouli_wheel_rl",
+  "/Game/Casa/Voitures/lada_jigouli/SM_lada_jigouli_wheel_rr.SM_lada_jigouli_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/lada_jigouli/SM_lada_jigouli_porte.SM_lada_jigouli_porte",
+ "charniere": [
+  75.85,
+  -79.39,
+  51.7
+ ],
+ "rayon_roue": 25.0,
+ "rayons_roues": [
+  24.98,
+  24.98,
+  24.98,
+  24.98
+ ],
+ "roues": [
+  [
+   133.32,
+   -66.02,
+   24.98
+  ],
+  [
+   133.32,
+   66.04,
+   24.98
+  ],
+  [
+   -110.08,
+   -66.02,
+   24.98
+  ],
+  [
+   -110.08,
+   66.04,
+   24.98
+  ]
+ ],
+ "W": 0.854,
+ "L": 2.05,
+ "toit": 1.1,
+ "cx": -0.0,
+ "sol": 0.0,
+ "siege": [
+  -5.42,
+  -36.72,
+  45.0
+ ],
+ "feux_arriere": [
+  [
+   -203.0,
+   -57.22,
+   73.7
+  ],
+  [
+   -203.0,
+   57.22,
+   73.7
+  ]
+ ],
+ "bras_camera": 528,
+ "masse": 1000,
+ "couple": 116,
+ "regime_max": 5600,
+ "ralenti": 850,
+ "montee": 5000,
+ "descente": 2200,
+ "rapports": [
+  3.67,
+  2.1,
+  1.36,
+  1.0
+ ],
+ "pont": 4.1,
+ "traction": "propulsion",
+ "vmax": 145,
+ "son": "essence",
+ "contact": "Hatchback",
+ "volume_moteur": 1.0
+}

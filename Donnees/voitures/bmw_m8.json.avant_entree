@@ -1,0 +1,93 @@
+{
+ "nom": "bmw_m8",
+ "titre": "BMW M8",
+ "caisse": "/Game/Casa/Voitures/bmw_m8/SK_bmw_m8.SK_bmw_m8",
+ "physique": "/Game/Casa/Voitures/bmw_m8/PA_bmw_m8.PA_bmw_m8",
+ "roue": "/Game/Casa/Voitures/bmw_m8/SM_bmw_m8_wheel_fl.SM_bmw_m8_wheel_fl",
+ "maillages_roues": [
+  "/Game/Casa/Voitures/bmw_m8/SM_bmw_m8_wheel_fl.SM_bmw_m8_wheel_fl",
+  "/Game/Casa/Voitures/bmw_m8/SM_bmw_m8_wheel_fr.SM_bmw_m8_wheel_fr",
+  "/Game/Casa/Voitures/bmw_m8/SM_bmw_m8_wheel_rl.SM_bmw_m8_wheel_rl",
+  "/Game/Casa/Voitures/bmw_m8/SM_bmw_m8_wheel_rr.SM_bmw_m8_wheel_rr"
+ ],
+ "porte": "/Game/Casa/Voitures/bmw_m8/SM_bmw_m8_porte.SM_bmw_m8_porte",
+ "charniere": [
+  66.7,
+  -94.42,
+  59.12
+ ],
+ "rayon_roue": 32.0,
+ "rayons_roues": [
+  31.96,
+  31.96,
+  31.96,
+  31.96
+ ],
+ "roues": [
+  [
+   147.99,
+   -78.95,
+   31.96
+  ],
+  [
+   147.99,
+   79.23,
+   32.11
+  ],
+  [
+   -128.1,
+   -78.95,
+   31.96
+  ],
+  [
+   -128.1,
+   79.23,
+   32.11
+  ]
+ ],
+ "W": 1.015,
+ "L": 2.3,
+ "toit": 1.258,
+ "cx": 0.0,
+ "sol": 0.0,
+ "siege": [
+  -36.0,
+  -43.64,
+  45.0
+ ],
+ "feux_arriere": [
+  [
+   -228.0,
+   -68.0,
+   84.29
+  ],
+  [
+   -228.0,
+   68.0,
+   84.29
+  ]
+ ],
+ "bras_camera": 592,
+ "masse": 1885,
+ "couple": 750,
+ "regime_max": 7200,
+ "ralenti": 750,
+ "montee": 6500,
+ "descente": 3000,
+ "rapports": [
+  5.0,
+  3.2,
+  2.14,
+  1.72,
+  1.31,
+  1.0,
+  0.82,
+  0.64
+ ],
+ "pont": 3.15,
+ "traction": "integrale",
+ "vmax": 250,
+ "son": "sport",
+ "contact": "SportsCar",
+ "volume_moteur": 1.0
+}

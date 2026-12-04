@@ -1,0 +1,75 @@
+# Correctif camera Casa — applique un ancrage rigide chaque frame en PIE.
+# Le DLL autorise par Smart App Control contient l'ancien filtre (retard horizontal
+# jusqu'a 24 cm -> distance caméra<->voiture qui « pompe »). On ne peut pas recompiler
+# le DLL (SAC bloque tout nouveau binaire), donc on corrige a l'execution depuis
+# l'editeur, qui est signe et deja autorise.
+import unreal
+
+_DEBUT = 0.0
+_VOITURE = [None]
+_COMPTEUR = [0]
+_PIE_DEMARRE = [False]
+_TICKS = [0]
+
+
+def _trouver_voiture():
+    try:
+        mondes = unreal.EditorLevelLibrary.get_pie_worlds()
+    except Exception:
+        mondes = []
+    for monde in mondes:
+        try:
+            voitures = unreal.GameplayStatics.get_all_actors_of_class(monde, unreal.CasaVoiture)
+        except Exception:
+            continue
+        if voitures:
+            return voitures[0]
+    return None
+
+
+def _tick(delta_time):
+    global _DEBUT
+    if _DEBUT == 0.0:
+        _DEBUT = 1.0
+        unreal.log('[camfix] tick actif')
+    _TICKS[0] += 1
+    # Demarre le PIE automatiquement apres ~20 s (une fois que l'editeur est pret).
+    if not _PIE_DEMARRE[0] and _TICKS[0] > 1200:
+        _PIE_DEMARRE[0] = True
+        try:
+            sous = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
+            sous.editor_request_begin_play()
+            unreal.log('[camfix] PIE demande')
+        except Exception as e:
+            unreal.log_error('[camfix] echec demarrage PIE : %s' % e)
+    if _VOITURE[0] is None:
+        v = _trouver_voiture()
+        if v is not None:
+            _VOITURE[0] = v
+            unreal.log('[camfix] voiture trouvee : %s' % v.get_name())
+        return
+
+    v = _VOITURE[0]
+    try:
+        ancre = v.get_editor_property('ancre_camera')
+        bras = v.get_editor_property('bras')
+        position = v.get_actor_location()
+        rotation = v.get_actor_rotation()
+        ancre.set_world_location(unreal.Vector(position.x, position.y, position.z))
+        ancre.set_world_rotation(unreal.Rotator(0.0, rotation.yaw, 0.0))
+        _COMPTEUR[0] += 1
+        if _COMPTEUR[0] % 60 == 0 and bras is not None:
+            cam = v.get_editor_property('camera')
+            if cam is not None:
+                pc = cam.get_component_location()
+                d = ((pc.x - position.x) ** 2 + (pc.y - position.y) ** 2 + (pc.z - position.z) ** 2) ** 0.5
+                unreal.log('[camfix] dist caisse-cam = %.2f cm, bras = %.1f' % (d, bras.target_arm_length))
+    except Exception as e:
+        unreal.log_error('[camfix] erreur : %s' % e)
+
+
+try:
+    unreal.register_slate_post_tick_callback(_tick)
+    unreal.log('[camfix] init_unreal.py charge, callback enregistree')
+except Exception as e:
+    unreal.log_error('[camfix] echec enregistrement : %s' % e)

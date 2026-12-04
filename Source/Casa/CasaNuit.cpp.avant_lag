@@ -1,0 +1,319 @@
+#include "CasaNuit.h"
+#include "CasaInstances.h"
+#include "CasaLumiere.h"
+#include "Components/SpotLightComponent.h"
+#include "Components/PointLightComponent.h"
+#include "Components/InstancedStaticMeshComponent.h"
+#include "Engine/StaticMesh.h"
+#include "Engine/PostProcessVolume.h"
+#include "Materials/MaterialInstanceDynamic.h"
+#include "Materials/MaterialParameterCollection.h"
+#include "Kismet/KismetMaterialLibrary.h"
+#include "Kismet/GameplayStatics.h"
+#include "GameFramework/PlayerController.h"
+#include "GameFramework/Character.h"
+#include "EngineUtils.h"
+#include "Misc/FileHelper.h"
+#include "Misc/Paths.h"
+#include "Misc/CommandLine.h"
+
+namespace
+{
+	TMap<FString, float>* IniNuit = nullptr;
+	constexpr float CASE_TETES = 5000.f;   // 50 m
+}
+
+float ACasaNuit::Reglage(const TCHAR* Cle, float Defaut)
+{
+	if (!IniNuit)
+	{
+		IniNuit = new TMap<FString, float>();
+		TArray<FString> L;
+		if (FFileHelper::LoadFileToStringArray(L, *(FPaths::ProjectDir() / TEXT("Donnees/nuit.ini"))))
+			for (FString S : L)
+			{
+				S.TrimStartAndEndInline();
+				FString A, B;
+				if (S.IsEmpty() || S.StartsWith(TEXT("#")) || S.StartsWith(TEXT(";")) || !S.Split(TEXT("="), &A, &B)) continue;
+				IniNuit->Add(A.TrimStartAndEnd(), FCString::Atof(*B.TrimStartAndEnd()));
+			}
+	}
+	const float* V = IniNuit->Find(Cle);
+	return V ? *V : Defaut;
+}
+
+bool ACasaNuit::NuitAvant() { return FParse::Param(FCommandLine::Get(), TEXT("CasaNuitAvant")); }
+
+ACasaNuit::ACasaNuit()
+{
+	PrimaryActorTick.bCanEverTick = true;
+	PrimaryActorTick.TickGroup = TG_PostUpdateWork;
+	RootComponent = CreateDefaultSubobject<USceneComponent>(TEXT("Racine"));
+	RootComponent->SetMobility(EComponentMobility::Movable);
+}
+
+void ACasaNuit::BeginPlay()
+{
+	Super::BeginPlay();
+	const TCHAR* Cmd = FCommandLine::Get();
+	MpcNuit = LoadObject<UMaterialParameterCollection>(nullptr, TEXT("/Game/Casa/Lumiere/MPC_Casa_Nuit.MPC_Casa_Nuit"));
+	const bool bAvant = NuitAvant();
+	if (MpcNuit)
+	{
+		UKismetMaterialLibrary::SetScalarParameterValue(this, MpcNuit, TEXT("Actif"), bAvant ? 0.f : 1.f);
+		UKismetMaterialLibrary::SetScalarParameterValue(this, MpcNuit, TEXT("Humide"), Reglage(TEXT("CaniveauHumide"), 0.6f));
+	}
+	if (bAvant) { SetActorTickEnabled(false); UE_LOG(LogTemp, Display, TEXT("[nuit] -CasaNuitAvant : nuit d'avant")); return; }
+	bLumieres = !FParse::Param(Cmd, TEXT("CasaNuitSansLumieres")) && Reglage(TEXT("Lumieres"), 1.f) > 0.f;
+	bHalos = !FParse::Param(Cmd, TEXT("CasaNuitSansHalos")) && Reglage(TEXT("Halos"), 1.f) > 0.f;
+	bFenetres = !FParse::Param(Cmd, TEXT("CasaNuitSansFenetres")) && Reglage(TEXT("Fenetres"), 1.f) > 0.f;
+	bJoueur = !FParse::Param(Cmd, TEXT("CasaNuitSansJoueur")) && Reglage(TEXT("Joueur"), 1.f) > 0.f;
+
+	const FLinearColor Sodium(Reglage(TEXT("LumR"), 1.f), Reglage(TEXT("LumG"), 0.6f), Reglage(TEXT("LumB"), 0.28f));
+	if (bLumieres)
+	{
+		const int32 N = FMath::Clamp(int32(Reglage(TEXT("NbLumieres"), 24.f)), 0, 64);
+		for (int32 i = 0; i < N; ++i)
+		{
+			USpotLightComponent* L = NewObject<USpotLightComponent>(this);
+			L->SetupAttachment(RootComponent);
+			L->SetMobility(EComponentMobility::Movable);
+			L->SetCastShadows(false);
+			L->SetIntensityUnits(ELightUnits::Candelas);
+			L->SetIntensity(0.f);
+			L->SetAttenuationRadius(Reglage(TEXT("LumPortee"), 1800.f));
+			L->SetInnerConeAngle(Reglage(TEXT("LumConeInterieur"), 40.f));
+			L->SetOuterConeAngle(Reglage(TEXT("LumCone"), 75.f));
+			L->SetLightColor(Sodium, false);
+			L->SetIndirectLightingIntensity(Reglage(TEXT("LumIndirect"), 0.f));
+			L->SetVolumetricScatteringIntensity(0.f);
+			L->SetSourceRadius(Reglage(TEXT("LumSource"), 25.f));
+			L->bUseInverseSquaredFalloff = true;
+			L->SetVisibility(false);
+			L->RegisterComponent();
+			L->SetWorldRotation(FRotator(-90.f, 0.f, 0.f));
+			Projecteurs.Add(L);
+		}
+	}
+	if (bHalos)
+	{
+		UStaticMesh* Sphere = LoadObject<UStaticMesh>(nullptr, TEXT("/Game/Casa/Lumiere/SM_Casa_HaloSphere.SM_Casa_HaloSphere"));
+		UMaterialInterface* M = LoadObject<UMaterialInterface>(nullptr, TEXT("/Game/Casa/Lumiere/M_Casa_HaloLampe.M_Casa_HaloLampe"));
+		if (Sphere && M)
+		{
+			Halos = NewObject<UInstancedStaticMeshComponent>(this);
+			Halos->SetStaticMesh(Sphere);
+			HaloMat = UMaterialInstanceDynamic::Create(M, this);
+			HaloMat->SetVectorParameterValue(TEXT("Couleur"), FLinearColor(Reglage(TEXT("HaloR"), 1.f), Reglage(TEXT("HaloG"), 0.66f), Reglage(TEXT("HaloB"), 0.36f)));
+			HaloMat->SetScalarParameterValue(TEXT("Exposant"), Reglage(TEXT("HaloExposant"), 2.5f));
+			Halos->SetMaterial(0, HaloMat);
+			Halos->SetMobility(EComponentMobility::Movable);
+			Halos->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+			Halos->SetCastShadow(false);
+			Halos->bAffectDistanceFieldLighting = false;
+			Halos->bAffectDynamicIndirectLighting = false;
+			Halos->SetVisibility(false);
+			Halos->SetupAttachment(RootComponent);
+			Halos->RegisterComponent();
+			Halos->SetWorldTransform(FTransform::Identity);
+		}
+		else { bHalos = false; UE_LOG(LogTemp, Warning, TEXT("[nuit] halo : SM_Casa_HaloSphere / M_Casa_HaloLampe absents")); }
+	}
+	if (bFenetres)
+	{
+		if (UMaterialInterface* M = LoadObject<UMaterialInterface>(nullptr, TEXT("/Game/Casa/Lumiere/M_Casa_FenetresNuit.M_Casa_FenetresNuit")))
+			FenetresMat = UMaterialInstanceDynamic::Create(M, this);
+		if (!FenetresMat) { bFenetres = false; UE_LOG(LogTemp, Warning, TEXT("[nuit] M_Casa_FenetresNuit absent")); }
+		// volume à part (seulement ce matériau, aucun autre réglage) : ajouté au volume de la lumière, un cadre de texture
+		// parasite apparaissait au bord de l'image
+		PPV = GetWorld()->SpawnActor<APostProcessVolume>();
+		if (PPV) { PPV->bUnbound = true; PPV->Priority = 50.f; PPV->BlendWeight = 1.f; PPV->bEnabled = false; }
+		else bFenetres = false;
+	}
+	if (bJoueur)
+	{
+		auto Creer = [&](const TCHAR* Pre, FLinearColor Defaut) -> UPointLightComponent*
+		{
+			UPointLightComponent* L = NewObject<UPointLightComponent>(this);
+			L->SetupAttachment(RootComponent);
+			L->SetMobility(EComponentMobility::Movable);
+			L->SetCastShadows(false);
+			L->SetIntensityUnits(ELightUnits::Candelas);
+			L->SetIntensity(0.f);
+			L->SetAttenuationRadius(Reglage(*FString::Printf(TEXT("%sPortee"), Pre), 400.f));
+			L->SetLightColor(FLinearColor(Reglage(*FString::Printf(TEXT("%sR"), Pre), Defaut.R), Reglage(*FString::Printf(TEXT("%sG"), Pre), Defaut.G), Reglage(*FString::Printf(TEXT("%sB"), Pre), Defaut.B)), false);
+			L->SetLightingChannels(false, true, false);   // seulement le joueur (canal 1)
+			L->SetIndirectLightingIntensity(0.f);
+			L->SetVolumetricScatteringIntensity(0.f);
+			L->SetSourceRadius(30.f);
+			L->SetVisibility(false);
+			L->RegisterComponent();
+			return L;
+		};
+		Contour = Creer(TEXT("Contour"), FLinearColor(0.75f, 0.85f, 1.f));
+		Appoint = Creer(TEXT("Appoint"), FLinearColor(1.f, 0.8f, 0.6f));
+	}
+	UE_LOG(LogTemp, Display, TEXT("[nuit] prêt : %d projecteurs, halos=%d, fenêtres=%d, joueur=%d"), Projecteurs.Num(), bHalos ? 1 : 0, bFenetres ? 1 : 0, bJoueur ? 1 : 0);
+}
+
+void ACasaNuit::LireTetes()
+{
+	for (TActorIterator<ACasaInstances> It(GetWorld()); It; ++It) { It->TetesLampadaires(Tetes); break; }
+	if (Tetes.IsEmpty()) return;
+	for (int32 i = 0; i < Tetes.Num(); ++i)
+		CasesTetes.FindOrAdd(Cle(FMath::FloorToInt(Tetes[i].X / CASE_TETES), FMath::FloorToInt(Tetes[i].Y / CASE_TETES))).Add(i);
+	bTetesLues = true;
+	UE_LOG(LogTemp, Display, TEXT("[nuit] %d têtes de lampadaires"), Tetes.Num());
+}
+
+void ACasaNuit::Eteindre()
+{
+	for (USpotLightComponent* L : Projecteurs) if (L) { L->SetIntensity(0.f); L->SetVisibility(false); }
+	if (Halos) Halos->SetVisibility(false);
+	if (PPV) PPV->bEnabled = false;
+	if (Contour) Contour->SetVisibility(false);
+	if (Appoint) Appoint->SetVisibility(false);
+	DernierCentreHalos = FVector(1e12);
+	bNuitAppliquee = false;
+}
+
+void ACasaNuit::MajProjecteurs(const FVector& Vue)
+{
+	if (Projecteurs.IsEmpty()) return;
+	const float Rayon = Reglage(TEXT("RayonLumieres"), 120.f) * 100.f;
+	struct FCand { int32 I; float D; };
+	TArray<FCand> C;
+	const int32 N = FMath::CeilToInt(Rayon / CASE_TETES);
+	const int32 X0 = FMath::FloorToInt(Vue.X / CASE_TETES), Y0 = FMath::FloorToInt(Vue.Y / CASE_TETES);
+	for (int32 dx = -N; dx <= N; ++dx)
+		for (int32 dy = -N; dy <= N; ++dy)
+			if (const TArray<int32>* L = CasesTetes.Find(Cle(X0 + dx, Y0 + dy)))
+				for (int32 i : *L)
+				{
+					const float D = FVector::Dist2D(Tetes[i], Vue);
+					if (D < Rayon) C.Add({ i, D });
+				}
+	C.Sort([](const FCand& A, const FCand& B) { return A.D < B.D; });
+	const int32 NbL = Projecteurs.Num();
+	if (C.Num() > NbL) C.SetNum(NbL);
+	// limite de fondu : la plus lointaine des têtes retenues (pas de saut quand une lumière change de tête)
+	const float Limite = C.Num() == NbL ? C.Last().D : Rayon;
+	const float Int = Reglage(TEXT("LumIntensite"), 1800.f) * Nuit;
+	const int32 NbVol = int32(Reglage(TEXT("NbVolumetriques"), 6.f));
+	const float Vol = Reglage(TEXT("LumVolumetrique"), 1.5f);
+	for (int32 k = 0; k < NbL; ++k)
+	{
+		USpotLightComponent* L = Projecteurs[k];
+		if (k >= C.Num()) { L->SetIntensity(0.f); L->SetVisibility(false); continue; }
+		const FCand& Ca = C[k];
+		const float Fondu = 1.f - FMath::SmoothStep(0.7f * Limite, Limite, Ca.D);
+		L->SetWorldLocation(Tetes[Ca.I] - FVector(0.f, 0.f, 15.f));
+		L->SetIntensity(Int * Fondu);
+		L->SetVolumetricScatteringIntensity(k < NbVol ? Vol : 0.f);
+		L->SetVisibility(Fondu > 0.01f);
+	}
+}
+
+void ACasaNuit::MajHalos(const FVector& Vue)
+{
+	if (!Halos) return;
+	if (FVector::Dist2D(Vue, DernierCentreHalos) < 2500.f && Halos->IsVisible()) return;
+	DernierCentreHalos = Vue;
+	const float Rayon = Reglage(TEXT("HaloRayon"), 450.f) * 100.f;
+	const float Taille = Reglage(TEXT("HaloTaille"), 2.2f);
+	const float Croissance = Reglage(TEXT("HaloCroissance"), 250.f) * 100.f;
+	TArray<FTransform> T;
+	const int32 N = FMath::CeilToInt(Rayon / CASE_TETES);
+	const int32 X0 = FMath::FloorToInt(Vue.X / CASE_TETES), Y0 = FMath::FloorToInt(Vue.Y / CASE_TETES);
+	for (int32 dx = -N; dx <= N; ++dx)
+		for (int32 dy = -N; dy <= N; ++dy)
+			if (const TArray<int32>* L = CasesTetes.Find(Cle(X0 + dx, Y0 + dy)))
+				for (int32 i : *L)
+				{
+					const float D = FVector::Dist(Tetes[i], Vue);
+					if (D > Rayon) continue;
+					// un peu plus gros au loin (sinon un point d'un pixel), jusqu'à x2,5
+					const float S = Taille * FMath::Min(1.f + D / Croissance, 2.5f);
+					T.Add(FTransform(FQuat::Identity, Tetes[i] + FVector(0.f, 0.f, 10.f), FVector(S)));
+				}
+	Halos->ClearInstances();
+	Halos->AddInstances(T, false, true);
+	Halos->SetVisibility(true);
+}
+
+void ACasaNuit::MajJoueur(const FVector& Vue, const FRotator& Rot)
+{
+	if (!Contour || !Appoint) return;
+	APlayerController* PC = UGameplayStatics::GetPlayerController(this, 0);
+	ACharacter* Ch = PC ? Cast<ACharacter>(PC->GetPawn()) : nullptr;
+	if (!Ch || Ch->IsHidden())
+	{
+		Contour->SetVisibility(false); Appoint->SetVisibility(false);
+		return;
+	}
+	if (PionCanal.Get() != Ch)
+	{
+		// les maillages du joueur reçoivent aussi le canal 1 (lumières de contour / d'appoint qui ne touchent que lui)
+		TInlineComponentArray<UPrimitiveComponent*> Prims(Ch);
+		for (UPrimitiveComponent* P : Prims) if (P) P->SetLightingChannels(true, true, false);
+		TArray<AActor*> Attaches; Ch->GetAttachedActors(Attaches, true, true);
+		for (AActor* A : Attaches)
+		{
+			TInlineComponentArray<UPrimitiveComponent*> P2(A);
+			for (UPrimitiveComponent* P : P2) if (P) P->SetLightingChannels(true, true, false);
+		}
+		PionCanal = Ch;
+	}
+	FVector F = Rot.Vector(); F.Z = 0.f; F = F.GetSafeNormal();
+	if (F.IsNearlyZero()) F = FVector::ForwardVector;
+	const FVector D = FVector::CrossProduct(FVector::UpVector, F);
+	const FVector Torse = Ch->GetActorLocation() + FVector(0.f, 0.f, 40.f);
+	// contour : derrière le joueur vu de la caméra, en haut, un peu sur le côté ; appoint : côté caméra, bas et doux
+	Contour->SetWorldLocation(Torse + F * Reglage(TEXT("ContourRecul"), 170.f) + FVector(0.f, 0.f, Reglage(TEXT("ContourHaut"), 110.f)) + D * 70.f);
+	Appoint->SetWorldLocation(Torse - F * Reglage(TEXT("AppointRecul"), 140.f) + FVector(0.f, 0.f, 30.f) - D * 50.f);
+	Contour->SetIntensity(Reglage(TEXT("ContourIntensite"), 60.f) * Nuit);
+	Appoint->SetIntensity(Reglage(TEXT("AppointIntensite"), 12.f) * Nuit);
+	Contour->SetVisibility(true); Appoint->SetVisibility(true);
+}
+
+void ACasaNuit::Tick(float Dt)
+{
+	Super::Tick(Dt);
+	if (!Lumiere.IsValid())
+		for (TActorIterator<ACasaLumiere> It(GetWorld()); It; ++It) { Lumiere = *It; break; }
+	const bool bN = Lumiere.IsValid() && Lumiere->EstNuit();
+	Nuit = FMath::FInterpConstantTo(Nuit, bN ? 1.f : 0.f, Dt, 0.7f);
+	if (Nuit <= 0.f) { if (bNuitAppliquee) Eteindre(); return; }
+	if (!bTetesLues) LireTetes();
+	APlayerController* PC = UGameplayStatics::GetPlayerController(this, 0);
+	if (!PC) return;
+	FVector Vue; FRotator Rot; PC->GetPlayerViewPoint(Vue, Rot);
+	bNuitAppliquee = true;
+	if (bJoueur) MajJoueur(Vue, Rot);
+	Attente -= Dt; AttenteSol -= Dt;
+	const bool bFondu = Nuit < 1.f;
+	if (Attente > 0.f && !bFondu) return;
+	Attente = 0.2f;
+	if (bTetesLues)
+	{
+		if (bLumieres) MajProjecteurs(Vue);
+		if (bHalos) MajHalos(Vue);
+		if (HaloMat) HaloMat->SetScalarParameterValue(TEXT("Force"), Reglage(TEXT("HaloForce"), 6.f) * Nuit);
+	}
+	if (bFenetres && FenetresMat && PPV)
+	{
+		if (AttenteSol <= 0.f)
+		{
+			// sol sous la caméra (repère des 4 m sans fenêtres allumées) : un rayon vers le bas toutes les 0,5 s
+			AttenteSol = 0.5f;
+			FHitResult H; FCollisionQueryParams Q(SCENE_QUERY_STAT(CasaNuitSol), false);
+			if (APawn* P = PC->GetPawn()) Q.AddIgnoredActor(P);
+			SolZ = GetWorld()->LineTraceSingleByChannel(H, Vue, Vue - FVector(0.f, 0.f, 8000.f), ECC_Visibility, Q) ? H.ImpactPoint.Z : Vue.Z - 170.f;
+		}
+		FenetresMat->SetVectorParameterValue(TEXT("A"), FLinearColor(Reglage(TEXT("FenetresForce"), 3.f) * Nuit, Reglage(TEXT("FenetresPart"), 0.4f), Reglage(TEXT("FenetresSeuil"), 0.07f), 0.f));
+		FenetresMat->SetVectorParameterValue(TEXT("B"), FLinearColor(Reglage(TEXT("FenetresLargeur"), 320.f), Reglage(TEXT("FenetresEtage"), 310.f), Reglage(TEXT("FenetresDistance"), 600.f) * 100.f, 0.f));
+		FenetresMat->SetScalarParameterValue(TEXT("SolZ"), SolZ);
+		FenetresMat->SetScalarParameterValue(TEXT("Att"), Reglage(TEXT("FenetresAttenuation"), 450.f) * 100.f);
+		if (!PPV->bEnabled) { PPV->AddOrUpdateBlendable(FenetresMat, 1.f); PPV->bEnabled = true; }
+	}
+}
